@@ -1,0 +1,55 @@
+{
+  "source_zip": "UPLOAD_NTERM_NCOV_40M_results.zip",
+  "source_member": "report/all_ablation_per_map.csv",
+  "source_member_sha256": "03c5993963a56a0b58a121d7fe41ceb27cdf36a1f28ca6e27cb5ce892154dae2",
+  "selected": {
+    "evaluation_phase": "test",
+    "checkpoint_step": 40001536,
+    "n_rows": 2440
+  },
+  "filtered_sha256": "38312fab047539a64960834f287783685b71226665f2e796008c2dbbf3573ada",
+  "server_completed_test_receipts": {
+    "NTERM": {
+      "path": "chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42/NTERM/test/B6/step_40001536/complete.json",
+      "size_bytes": 634,
+      "sha256": "0c479306f97e694ed5e1469ee5c4d566ce1820438cf1352e2c6594cb77404d26",
+      "stable_during_read": true,
+      "metadata": {
+        "checkpoint_sha256": "12f6da6ccc5bf377078fbe9204b68162bc0a4b86d2c2a1d549bb22fbbf21a8cf",
+        "checkpoint_step": 40001536,
+        "files": {
+          "identity.json": "79a412a52e25ae7d3f4dcd92cfb6507bbef79cf38a7ace1844f97b2d09528b47",
+          "per_map.csv": "4547effa185affc4ff9c366d5549560298da74e9f3e75152b74fbc21d3cda078",
+          "summary.json": "9795199c702bdaa56ab54efc5e442ef90a89ee54f00c85f402d3b21ef96a92f0"
+        },
+        "identity": "23f69f63a4083bf8cf21e983ed8e6d60ecdff80713195bfa2b501d3e66ab15f4",
+        "n_maps": 1220,
+        "nominal_m": 40,
+        "parameter_sha256": "756b6d79cea42b28d20118160029e42fb4fc0f1326a3c569015c0f21547bef17",
+        "scope": "test"
+      },
+      "status": "read"
+    },
+    "NCOV": {
+      "path": "chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42/NCOV/test/B6/step_40001536/complete.json",
+      "size_bytes": 634,
+      "sha256": "1ffe1af6783a97e1792ce54ed3da74612e31df0aa830ccbf06f33c074358e101",
+      "stable_during_read": true,
+      "metadata": {
+        "checkpoint_sha256": "d8c6c0576d340f8fb5fcda7ab8757c4c682457081ad7767c04b02de2aef67e9d",
+        "checkpoint_step": 40001536,
+        "files": {
+          "identity.json": "7902d6cb1cdf72c3934bd93a5a7f6957ff88c88d9dace57cf0e6ee718650fc9a",
+          "per_map.csv": "637e44cabeea29eabc24f7554f540095863809880314712e210499be5a5aeee7",
+          "summary.json": "9c1361d84e42e6fa6bd778aaabdb8d91cde11e4556c213eb56cad941b2e107b1"
+        },
+        "identity": "2fc7d1d5bc06b05c0cc3c8b63b3527c28db28199a80843d2b0ac4d3d0f97093c",
+        "n_maps": 1220,
+        "nominal_m": 40,
+        "parameter_sha256": "3cd1631265bed6162716a5e3ed75057e6efb9dd125349886f9d5217c5956f54a",
+        "scope": "test"
+      },
+      "status": "read"
+    }
+  }
+}

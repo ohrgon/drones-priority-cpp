@@ -1,0 +1,304 @@
+{
+  "Raw_and_Refined": true,
+  "at": "2026-12-03T08:37:19.713497+00:00",
+  "checkpoint": {
+    "nominal_m": 40,
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B124_beta05_40M_CP5M_VAL1M_nativefix_seed42/B2/continue_20_40M/runs/ppo_COST11_FULL_B2_beta05_seed42_to40M/checkpoints/step_40001536.zip",
+    "sha256": "9c415b2f95c13aa28eb73d0833c224a2ef2a7c78cd78b01e33588b8f5419a56f"
+  },
+  "checks": [
+    {
+      "absolute_difference": 0.0,
+      "actual": 1578.2901679255035,
+      "expected": 1578.2901679255035,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "mission_time_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": null,
+      "actual": null,
+      "expected": null,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 910.0,
+      "expected": 910.0,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "steps",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 216.0,
+      "expected": 216.0,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "turn_count",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1578.2901679255035,
+      "expected": 1578.2901679255035,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "mission_time_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": null,
+      "actual": null,
+      "expected": null,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 910.0,
+      "expected": 910.0,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "steps",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 216.0,
+      "expected": 216.0,
+      "map_id": "test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy",
+      "metric": "turn_count",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 2160.4604063977536,
+      "expected": 2160.4604063977536,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "mission_time_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1003.5023395136952,
+      "expected": 1003.5023395136952,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1467.0,
+      "expected": 1467.0,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "steps",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 79.0,
+      "expected": 79.0,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "turn_count",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 2081.928630361186,
+      "expected": 2081.928630361186,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "mission_time_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 983.004607127369,
+      "expected": 983.004607127369,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1423.0,
+      "expected": 1423.0,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "steps",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 67.0,
+      "expected": 67.0,
+      "map_id": "test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy",
+      "metric": "turn_count",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 2170.21754577741,
+      "expected": 2170.21754577741,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "mission_time_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 983.1784736487924,
+      "expected": 983.1784736487924,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1427.0,
+      "expected": 1427.0,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "steps",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 125.0,
+      "expected": 125.0,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "turn_count",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 2059.549644450528,
+      "expected": 2059.549644450528,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "mission_time_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 949.7036362974757,
+      "expected": 949.7036362974757,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1361.0,
+      "expected": 1361.0,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "steps",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 112.0,
+      "expected": 112.0,
+      "map_id": "test/real/map_00912_50x50_active29x44_cell18.00.npy",
+      "metric": "turn_count",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1869.0456341128481,
+      "expected": 1869.0456341128481,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "mission_time_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 791.2806720760159,
+      "expected": 791.2806720760159,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1152.0,
+      "expected": 1152.0,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "steps",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 183.0,
+      "expected": 183.0,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "turn_count",
+      "stage": "Raw",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1767.0535904701258,
+      "expected": 1767.0535904701258,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "mission_time_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 759.0223364483675,
+      "expected": 759.0223364483675,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "priority_weighted_first_visit_latency_sec",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 1082.0,
+      "expected": 1082.0,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "steps",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    },
+    {
+      "absolute_difference": 0.0,
+      "actual": 180.0,
+      "expected": 180.0,
+      "map_id": "test/real/map_03246_50x50_active29x42_cell19.00.npy",
+      "metric": "turn_count",
+      "stage": "Refined",
+      "tolerance": 2e-06
+    }
+  ],
+  "identity": "bd220b9061123bdc3821621a8f916a57b23a94d527c530a19284002a8c903b65",
+  "maps": 4,
+  "state": "passed",
+  "tolerance_sec": 2e-06
+}

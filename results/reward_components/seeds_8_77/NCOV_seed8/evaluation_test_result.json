@@ -1,0 +1,48 @@
+{
+  "B": 6,
+  "case": "NCOV",
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_REWARD_COMPONENTS_40M_seed8_77_gpu23_v1_1/NCOV_seed8/stages/stage40M/runs/ppo_relaxedB6_COST11_NCOV_H5_b0.5_seed8__continue_to_40000000/last_model.zip",
+    "sha256": "97f525c7a35ca5e0c513715ba3961a7a24e63527967c53b104542fdc16e0c522"
+  },
+  "device": "cpu",
+  "files": {
+    "identity.json": "468ea2685d57b7a97498f97d651f2a1ce218a863d909f1e36f29f05f37f83924",
+    "raw_per_map.csv": "82146a3eea7392fcd39e953890c0597481d49b86bd2aabddb3be87cd026769cc",
+    "summary.json": "14d2ba103b83cac06f1ec2953d69516c15dc29ce078da92a325524b720b805e2"
+  },
+  "identity": "7a83cf7916d7ad34decc5326eb203a18c421f37aca7e4bb76f344ba478d42f0c",
+  "job_id": "NCOV_seed8",
+  "n_maps": 1220,
+  "optimizer_updates": 0,
+  "seed": 8,
+  "split": "test",
+  "stage": "Raw",
+  "state": "completed",
+  "summary": [
+    {
+      "all_mean_J": 1449.797499945566,
+      "all_mean_Lw_tilde": 857.3259694526173,
+      "all_mean_T_dagger": 2042.2690304385153,
+      "n_maps": 720,
+      "n_success": 670,
+      "source": "synthetic",
+      "success_mean_Lw": 847.2810989590037,
+      "success_mean_T": 1973.1814709158443,
+      "success_rate": 0.9305555555555556
+    },
+    {
+      "all_mean_J": 1718.9770917145818,
+      "all_mean_Lw_tilde": 1039.290939097834,
+      "all_mean_T_dagger": 2398.663244331332,
+      "n_maps": 500,
+      "n_success": 500,
+      "source": "osm",
+      "success_mean_Lw": 1039.290939097834,
+      "success_mean_T": 2398.663244331332,
+      "success_rate": 1.0
+    }
+  ],
+  "torch_threads": 4
+}

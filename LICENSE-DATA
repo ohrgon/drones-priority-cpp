@@ -4,15 +4,16 @@ Data license
 1. Synthetic maps, trained checkpoints, and result files
 --------------------------------------------------------
 
-The files under data/synthetic/, data/flight_logs/, models/, results/, and the
-reference CSV/JSON inputs stored inside src/*/reference/ and src/*/evidence/
-were produced by the authors and are released under the Creative Commons
-Attribution 4.0 International License (CC BY 4.0),
+The files under data/synthetic/, data/flight_logs/, data/preliminary_flights/,
+models/, results/, and the reference CSV/JSON inputs stored inside
+src/*/reference/ and src/*/evidence/ were produced by the authors and are
+released under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0),
 https://creativecommons.org/licenses/by/4.0/
 
-Attribution: Oh, Y.; Song, C.; Oh, J.; Lee, I. (2026). Single-UAV Coverage Path
-Planning with Priority-Weighted First-Visit Latency and Completion Time --
-reproduction materials. University of Seoul.
+Attribution: Oh, Y.; Song, C.; Oh, J.; Lee, I. (2026). Planner Selection for
+Single-UAV Coverage with Priority-Weighted First-Visit Latency and Completion
+Time -- reproduction materials. University of Seoul.
 
 2. OpenStreetMap-derived maps
 -----------------------------

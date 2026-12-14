@@ -1,0 +1,13 @@
+﻿domain,condition,n_all,n_eligible,n_no_grade5,n_relocate_m_zero,n_start_unchanged
+synthetic,original,180,180,0,0,
+synthetic,flat,180,180,0,0,
+synthetic,binary,180,180,0,0,
+synthetic,relocate5,180,180,0,0,
+synthetic,opposite,180,180,0,0,0
+synthetic,random,180,180,0,0,1
+osm,original,100,100,2,2,
+osm,flat,100,100,2,2,
+osm,binary,100,100,2,2,
+osm,relocate5,100,98,2,2,
+osm,opposite,100,100,2,2,0
+osm,random,100,100,2,2,0

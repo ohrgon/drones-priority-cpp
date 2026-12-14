@@ -1,0 +1,12 @@
+{
+  "binding_sha256": "3d7c4469816a8a7217852205c2234b520cc79cf32f67c4ea944fb643ae71d484",
+  "checkpoint": {
+    "nominal_m": 40,
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B124_beta05_40M_CP5M_VAL1M_nativefix_seed42/B1/continue_20_40M/runs/ppo_COST11_FULL_B1_beta05_seed42_to40M/checkpoints/step_40001536.zip",
+    "sha256": "18b031a1808ec821c5eb2cc457cd927904976e933957753fb7dbee5b2f9d104b"
+  },
+  "manifest_sha256": "cc2143c85373300a40e9a426d038e74aeeb5d60c480fa81eec7761e7caefebfa",
+  "plan": "11c1e86f27691f3461094a0842ffcbb23c4735dde499aa25b5fbd7ec6d431409",
+  "sha256": "dad43f05683e8cfda229951e403bc3298355a988df48bb75a5664a9542a3394b"
+}

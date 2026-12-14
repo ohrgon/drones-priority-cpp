@@ -1,0 +1,13 @@
+{
+  "candidate_map_pairs": 3060,
+  "completed_at": "2026-12-05T11:06:34.649984+00:00",
+  "expected_pairs": 3060,
+  "failures": [],
+  "files": {
+    "candidate_map_medians.csv": "ba3e0ea946535a39e6dfbbc7494e476a42f8eed77c18240f35e5daabdc135e03",
+    "candidate_map_runs.csv": "09c8bf44d9a45add669059ac4ee69f6c66c977169ea69f7602cb8a99f80015cd"
+  },
+  "package_id": "a626f668d3675a53f7dece2e9f76ede52c8aacdd182ab47b07e6be9d1af7c394",
+  "repetitions": 3,
+  "state": "completed"
+}

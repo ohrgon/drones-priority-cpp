@@ -1,0 +1,7 @@
+{
+  "all_map_metrics": "T_dagger and Lw_tilde include failures at native H5 fixed cap; completed-only values are separate.",
+  "full_row": "Use MAIN Relaxed FULL seed8/42/77 Raw on identical Test identities; source comparison in provenance/FULL_schedule_comparison.json.",
+  "refined": "Not computed by this package; do not merge Raw ablations with Refined FULL.",
+  "sample_sd": "Across seed-level means, ddof=1, only after seeds8/42/77 all finish.",
+  "single_seed_fallback": "If four new jobs are incomplete at manuscript cutoff, retain seed42 Raw exploratory table."
+}

@@ -1,0 +1,25 @@
+{
+  "addendum1_sha256": "6b72cc1110d679ed84438a4e91e7443df16a27d6a1194381f46d3938687208a2",
+  "addendum2_sha256": "b3fcf351a0fb84af39b11c2cd69a8df4c9849562749dcfeea7a5a983e7c67ea1",
+  "analyses": [
+    "A1",
+    "A2a-h",
+    "A3",
+    "H1"
+  ],
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261201,
+  "bootstrap_strata": "pattern_x_tier",
+  "bootstrap_unit": "map",
+  "completed_at": "2026-12-03T12:25:45.830449+00:00",
+  "limitations": "Same generator/distribution; only Synthetic; no claim of out-of-distribution generalization.",
+  "maps": 900,
+  "original_selectors_added_to_C21": false,
+  "protocol_sha256": "6a7ddb25d819b7f9c621c15a1c6aea522c3376ee73fe6440de1d5cf123618ebe",
+  "ratio_added_to_C21": false,
+  "ratio_secondary_package": "ratio_controls_cpu_v1_1",
+  "secondary_complete": false,
+  "selection_tie_rule": "complete_then_Pareto_then_fixed_J_then_fixed_candidate_order",
+  "state": "completed",
+  "unique_primary_routes_per_map": 31
+}

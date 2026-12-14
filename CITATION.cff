@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these materials, please cite the software release and the paper."
-title: "Single-UAV Coverage Path Planning with Priority-Weighted First-Visit Latency and Completion Time: reproduction materials"
+title: "Planner Selection for Single-UAV Coverage with Priority-Weighted First-Visit Latency and Completion Time: reproduction materials"
 type: software
-version: 1.1.0
-date-released: 2026-11-01
+version: 1.2.0
+date-released: 2026-12-14
 license: MIT
 repository-code: "https://github.com/ohrgon/drones-priority-cpp"
 authors:
@@ -22,15 +22,17 @@ authors:
     email: iplee@uos.ac.kr
 keywords:
   - UAV coverage path planning
+  - planner selection
   - priority-aware planning
   - weighted first-visit latency
   - proximal policy optimization
   - action masking
   - progress constraints
   - connection refinement
+  - UAV waypoint execution
 preferred-citation:
   type: article
-  title: "Single-UAV Coverage Path Planning with Priority-Weighted First-Visit Latency and Completion Time"
+  title: "Planner Selection for Single-UAV Coverage with Priority-Weighted First-Visit Latency and Completion Time"
   journal: "Drones"
   year: 2026
   notes: "Submitted; update volume, pages and DOI after publication."

@@ -1,0 +1,4 @@
+﻿source,n_maps,n_success,success_pct,time_mean_population,time_mean_n,raw_T_s,raw_Lw_s,coverage_pct_all,mean_fixed_cap_weighted_first_visit_latency_sec,mean_fixed_cap_completion_score_sec,mean_elapsed_prefix_time_sec_all,invalid_action_count_all
+all,1220,1220,100.0,own_successful_maps,1220,1695.6905443401697,759.8241509257664,100.0,759.8241509257664,1695.6905443401697,1695.6905443401697,0
+osm,500,500,100.0,own_successful_maps,500,1965.6376348563347,890.9508473657046,100.0,890.9508473657046,1965.6376348563347,1965.6376348563347,0
+synthetic,720,720,100.0,own_successful_maps,720,1508.2272870372772,668.7639450646982,100.0,668.7639450646982,1508.2272870372772,1508.2272870372772,0

@@ -1,9 +1,9 @@
-# CPU planning-time measurements (Table 24 and Table S8)
+# CPU planning-time measurements (Tables S35 and S8)
 
 Wall-clock measurements of the complete offline planning pipeline (Stage 1 policy rollout and
-Stage 2 connection refinement) behind Section 5.5, Table 24 of the article and Table S8 of the
+Stage 2 connection refinement) behind Section 5.5 of the article and Tables S35 and S8 of the
 Supplementary Materials. The measurement code is the package in `src/cpu_timing/`; the aggregation
-script is `scripts/table24_reproduce.py`.
+script is `scripts/cpu_timing_analysis.py`.
 
 ## Layout
 
@@ -14,10 +14,10 @@ script is `scripts/table24_reproduce.py`.
 | `raw/timing_full_v3_t1_r3/per_map.csv`, `summary.csv`, `paper_table.csv`, `SUMMARY.txt` | Per-model summaries written by the benchmark itself (median / min / max over the three repetitions of each map; per-model statistics). |
 | `raw/timing_full_v3_t1_r3/run_config.json`, `hardware.json`, `status.json`, `worker_events.json`, `selected_maps.csv` | Run configuration (threads, CPU IDs, worker slots, map catalogue with SHA-256), CPU topology, run state and load averages, worker start/end times, selected maps. |
 | `raw/timing_full_v3_t1_r3/models/<model_key>_metadata.json` | Per-model audit of the checkpoint and native source files (SHA-256), software versions, thread settings and warm-up calls. |
-| `analysis/Table24_CPU_planning_times.csv` | Table 24: pooled statistics per domain × method over the successful model–map pairs of the three training seeds. |
-| `analysis/TableS8_seedwise_CPU_planning_times.csv` | Table S8: the same statistics per domain × method × training seed. |
+| `analysis/pooled_CPU_planning_times.csv` | Table S35: pooled statistics per domain × method over the successful model–map pairs of the three training seeds. |
+| `analysis/seedwise_CPU_planning_times.csv` | Table S8: the same statistics per domain × method × training seed. |
 | `analysis/per_pair_analysis.csv` | 7,320 model–map pairs: median / min / max of each timing over the three repetitions, route metrics, and the planning-time-to-modeled-T ratios. |
-| `analysis/failed_pairs.csv`, `analysis/failed_attempt_statistics.csv` | The 124 failed Relaxed attempts (Synthetic, Tiers 1 and 2) and their attempt times (Table 24 note). |
+| `analysis/failed_pairs.csv`, `analysis/failed_attempt_statistics.csv` | The 124 failed Relaxed attempts (Synthetic, Tiers 1 and 2) and their attempt times (note of Table S35). |
 | `analysis/stage_time_shares.csv` | Stage 1 / Stage 2 shares of the summed time of all successful trials (Section 5.5). |
 | `analysis/planning_to_matched_mission_time.csv` | Planning time relative to the modeled completion time T of the same Refined route (Section 5.5). |
 | `analysis/common_success_CPU_planning_times.csv`, `timing_by_tier.csv`, `longest_50_plans.csv`, `model_summary_all_maps.csv` | Additional views: six-model common-success set, per-tier descriptives, the 50 longest plans, per-model summaries. |
@@ -40,20 +40,26 @@ The benchmark's own log files (`logs/*.log`) and its lock file are not included.
 | Software | Python 3.10.18, PyTorch 2.7.1 (CPU), NumPy 2.2.6, Gymnasium 1.1.1, stable-baselines3 2.7.0, sb3-contrib 2.7.0. |
 | Run | Started 2026-10-31 09:07 UTC; total wall duration 64,429 s. Run identity `6398ab41…9cbf8d7f`. |
 
-## Aggregation (Table 24, Table S8)
+## Aggregation (Tables S35 and S8)
 
 1. Each model–map pair is summarized by the median of its three repetitions, separately for each timing (`raw_wall_sec` → Stage 1, `refine_validate_wall_sec` → Stage 2, `total_plan_wall_sec` → Total, `policy_action_only_wall_sec` → policy action selection).
-2. Successful pairs are pooled over the three training seeds within each domain × method group (Table 24) or kept per seed (Table S8).
+2. Successful pairs are pooled over the three training seeds within each domain × method group (Table S35) or kept per seed (Table S8).
 3. Mean, median and P95 (linear interpolation) are statistics of these per-pair medians; `total_max_single_trial_sec` is the largest individual repetition. Because the Stage 1 and Stage 2 medians are taken separately, their means need not sum to the mean total.
 4. Failed Raw attempts (action limit reached; no refinement is run) are excluded from the complete-plan statistics and reported separately with their attempt time.
 5. The planning-time ratio uses the total planning time and the modeled completion time T of the same Refined route of the same model–map pair.
 
-Column names: `stage1_mean_sec`, `stage2_including_validation_mean_sec`, `total_mean_sec`, `total_median_sec`, `total_p95_sec`, `total_max_single_trial_sec` and `policy_action_selection_mean_sec` are the Table 24 / Table S8 columns in order; `n_successful_pairs / n_evaluated_pairs` is the "Successful / evaluated pairs" column.
+Column names: `stage1_mean_sec`, `stage2_including_validation_mean_sec`, `total_mean_sec`, `total_median_sec`, `total_p95_sec`, `total_max_single_trial_sec` and `policy_action_selection_mean_sec` are the columns of Tables S35 and S8 in order; `n_successful_pairs / n_evaluated_pairs` is the "Successful / evaluated pairs" column.
 
 To recompute everything in `analysis/` from the raw records (Python standard library only, no planning is rerun):
 
 ```bash
-python scripts/table24_reproduce.py --input results/cpu_timing/raw/timing_full_v3_t1_r3 --out /tmp/timing_recomputed
+python scripts/cpu_timing_analysis.py --input results/cpu_timing/raw/timing_full_v3_t1_r3 --out /tmp/timing_recomputed
+```
+
+The printed Tables S35 and S8 are compared with `analysis/per_pair_analysis.csv` by
+
+```bash
+python scripts/reproduce.py --table "Table S35" --table "Table S8"
 ```
 
 ## Path placeholder and file identity

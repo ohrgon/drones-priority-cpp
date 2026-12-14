@@ -1,4 +1,4 @@
-run_id,domain,map,method,variant,record,fly_time_start_s,fly_time_end_s,segment_duration_s,status,used_in_table23,table23_T_exec_s
+run_id,domain,map,method,variant,record,fly_time_start_s,fly_time_end_s,segment_duration_s,status,in_table_3,T_exec_s
 S01,synthetic,priority_map2,BCD,refined,2026-10-06_11-12-01,89.2,562.5,473.3,complete,yes,473.3
 S02,synthetic,priority_map2,BCD,refined,2026-10-06_11-12-01,644.8,1032.6,387.8,incomplete,no,
 S03,synthetic,priority_map2,BCD,refined,2026-10-06_12-26-20,94.0,570.3,476.3,repeat,no,

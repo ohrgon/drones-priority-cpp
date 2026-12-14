@@ -1,0 +1,10 @@
+{
+  "action_convention": "0=up,1=right,2=down,3=left",
+  "at": "2026-12-04T07:38:56.624354+00:00",
+  "failed_complete_metrics": "T_sec/Lw_sec empty; Tdagger_sec/Ltilde_sec are failure-inclusive",
+  "native_raw_refined_replay": true,
+  "path": "ratio_routes.csv.gz",
+  "rows": 9200,
+  "selection_portfolio_member": false,
+  "sha256": "a03570f2bf6a57f3137d05e9c409f29c28c9fb4af2045d1483dfbdc49eaaf7aa"
+}

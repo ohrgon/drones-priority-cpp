@@ -1,0 +1,5 @@
+﻿dataset,tier,subset,total_maps,included_maps,excluded_maps,common_success_methods
+independent_synthetic900,tier_4,all_maps,30,30,0,"[""BCD"", ""WLG"", ""Strict-PPO-seed8"", ""Strict-PPO-seed42"", ""Strict-PPO-seed77"", ""Relaxed-PPO-seed8"", ""Relaxed-PPO-seed42"", ""Relaxed-PPO-seed77""]"
+independent_synthetic900,tier_5,all_maps,30,30,0,"[""BCD"", ""WLG"", ""Strict-PPO-seed8"", ""Strict-PPO-seed42"", ""Strict-PPO-seed77"", ""Relaxed-PPO-seed8"", ""Relaxed-PPO-seed42"", ""Relaxed-PPO-seed77""]"
+independent_synthetic900,tier_4,common_success_original_four_families_all_three_seeds,30,30,0,"[""BCD"", ""WLG"", ""Strict-PPO-seed8"", ""Strict-PPO-seed42"", ""Strict-PPO-seed77"", ""Relaxed-PPO-seed8"", ""Relaxed-PPO-seed42"", ""Relaxed-PPO-seed77""]"
+independent_synthetic900,tier_5,common_success_original_four_families_all_three_seeds,30,30,0,"[""BCD"", ""WLG"", ""Strict-PPO-seed8"", ""Strict-PPO-seed42"", ""Strict-PPO-seed77"", ""Relaxed-PPO-seed8"", ""Relaxed-PPO-seed42"", ""Relaxed-PPO-seed77""]"

@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "scope": "old Synthetic Test 180 + old OSM Test 100",
+  "main_lambda": 0.5,
+  "ABC_primary": "C23",
+  "A_choices": {
+    "0.0": "BCD",
+    "0.25": "BCD",
+    "0.5": "BCD",
+    "0.75": "BCD",
+    "1.0": "WLG"
+  },
+  "A_status": "formal_report_loaded",
+  "abc_report": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_SELECTION_ANALYSIS_RESULTS_v1_1/analysis_report.json",
+  "abc_report_sha256": "763ac3ac8d1cd0c40f28b2a564ff588831a18923b7a8f260472f8eb182b3a131",
+  "map_manifest_sha256": "b509cab8041a45f49b402bc7f9dfec8100658d201b44517a3d45fcd0655b343b",
+  "route_table_sha256": "8b61e601eb074e0b2e8f3fc02a7036350691642d86b25416594b1b605ca2daad",
+  "checks": {
+    "missing_expected_route_rows": 0
+  },
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261201,
+    "generator": "Python random.Random/Mersenne Twister",
+    "percentile": "linear 2.5th and 97.5th percentiles",
+    "unit": "map; same-map seed mean first",
+    "Synthetic": "resample within pattern × tier",
+    "OSM": "simple resampling"
+  },
+  "rank_change": "current rank minus original rank on the same eligible maps",
+  "failure_diagnostic": "When every route fails, Annex 4 picks the lowest penalized score for reporting only. No candidate is selected.",
+  "paired_vs_original": "variant minus original. Priority modifications change the weights in latency, so their Lw/J contrasts are descriptive.",
+  "common_complete": "For a within-map seed mean, joint completion requires completion in both conditions for all three seeds.",
+  "sources": [
+    "PROTOCOL_ADDENDUM_5_KO.md section 5",
+    "PROTOCOL_ADDENDUM_4_KO.md sections 2–4,8",
+    "PROTOCOL_ADDENDUM_4_SUPP2_KO.md sections 1–2",
+    "abc_analysis_v1_1/selection_abc.py: select, run_analysis"
+  ],
+  "complete_abc": true,
+  "hold_reasons": []
+}

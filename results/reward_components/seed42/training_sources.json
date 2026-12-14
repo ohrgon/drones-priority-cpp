@@ -1,0 +1,67 @@
+{
+  "report": "followup_received_20261129_1303/report.json",
+  "report_sha256": "96ae8729b83501486ec99cd8d00727bd28e325c7cbe8e1ad3910e33374a97e40",
+  "history_root": "chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42",
+  "cases": {
+    "NTERM": {
+      "runtime_hashes": {
+        "cost11_ablation_generated_core.py": "d4a453a64806322d15b9cde0204d8d1f481fb426c71050dd0c354a9018c7bd91",
+        "core_ch4.py": "4874b3553e87f592e1c7e25c2e35ec78a216d4a7830a5f57029f725c5ef0d3ca",
+        "full_v2_utils.py": "8a4aa1ea1adeeaac473bc38966eb9983f1826caf5d04b0cd955ffd253bbd903a",
+        "cost11_ablation_generated_logging.py": "1702fd9718fda5f1741fd9ecf253cdef82483444a025964cced7074b2411a0d3",
+        "coverage_core.py": "866d939c45fc51e6b9471582418017c5fe6f23b144aec76f9bfd4f331fde1c9d",
+        "resume_ch4.py": "c9fa408f610d50cfe1e6486cd4b503e1e5df7e0d931ed3696deac3b04ffec0c3",
+        "trainers_ch4_cost11_reward_horizon.py": "a3dbd577259d68b0c6f99e0aaa46b7bd1ae489f4c789dcc6b31ab6d9563d5235",
+        "nrg1_c3nt_cost5_features.py": "57c8aca1afd9b530f01687e5ba4c34602be7f04d34e759468a3dbf9eba57598b",
+        "core_ch4_bounded_b6.py": "da866974297f7187063a267ce3b6332072d38e68700a4e9d44c7e4ed51ec912d"
+      },
+      "native_version": "nrg1_cnn3_cost11_nterm_h5_externalcap_v1_20260927",
+      "source5M_spec_sha256": "38d769fbb5668d06bccf989fa766f52566d3bb92cb04f6fc4cde77617d446b36",
+      "source5M_settings_sha256": "07d22d1166ee6f3629aa1b90810a89aeaacdd66dcbb0f4523e953a005960d3b0",
+      "plan_sha256": "45bf791ce84814895601e02d260f357127e8b85d75875ee8853d461248b5a784",
+      "source_root": {
+        "actual_step": 5005312,
+        "checkpoint_path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42/NTERM/source5M/last_model.zip",
+        "checkpoint_sha256": "ad7edc1376f7cd719395e4ba33253cfb4476b6d311526fe8c7798bb82e634935",
+        "episodes": 3502,
+        "epoch_counter": 2444,
+        "original_base": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_C3NT_COST11_NTERM_NCOV_H5_H10_seed42/nterm_h5",
+        "original_run": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_C3NT_COST11_NTERM_NCOV_H5_H10_seed42/nterm_h5/runs/ppo_relaxedB6_C3NT_COST11_NTERM_H5_b0.5_g1_l0.95_budgetobs_seed42",
+        "snapshot_run": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42/NTERM/source5M",
+        "source_training_identity": "187b909e30074ce6aeb0379bee7da83359e26d45cbc110166c845cd3a95409fd"
+      },
+      "source_archives": "COST11_B6_NTERM_NCOV_TO40M_v1.zip/tests/native_snapshot",
+      "runtime_bytes_match_report": true
+    },
+    "NCOV": {
+      "runtime_hashes": {
+        "cost11_ablation_generated_core.py": "7ac5e4435ac310e8820d405e0d31d5867f75c1d7d40a0afd7194b841a62da1d7",
+        "core_ch4.py": "4874b3553e87f592e1c7e25c2e35ec78a216d4a7830a5f57029f725c5ef0d3ca",
+        "full_v2_utils.py": "8a4aa1ea1adeeaac473bc38966eb9983f1826caf5d04b0cd955ffd253bbd903a",
+        "cost11_ablation_generated_logging.py": "3dbe2689470f2200f03bef75d8b55f939179351e8530d585f848f75db63b4eaf",
+        "coverage_core.py": "866d939c45fc51e6b9471582418017c5fe6f23b144aec76f9bfd4f331fde1c9d",
+        "resume_ch4.py": "c9fa408f610d50cfe1e6486cd4b503e1e5df7e0d931ed3696deac3b04ffec0c3",
+        "trainers_ch4_cost11_reward_horizon.py": "a3dbd577259d68b0c6f99e0aaa46b7bd1ae489f4c789dcc6b31ab6d9563d5235",
+        "nrg1_c3nt_cost5_features.py": "57c8aca1afd9b530f01687e5ba4c34602be7f04d34e759468a3dbf9eba57598b",
+        "core_ch4_bounded_b6.py": "da866974297f7187063a267ce3b6332072d38e68700a4e9d44c7e4ed51ec912d"
+      },
+      "native_version": "nrg1_cnn3_cost11_ncov_h5_externalcap_v1_20260927",
+      "source5M_spec_sha256": "14998a6d0a7c6ed4c276aa096e1b9514c0ff72a467ea2de2769c0af825fb97b1",
+      "source5M_settings_sha256": "103d8273572b33043dc3c203d46a6e6a92477c19be98d627d78645c505855832",
+      "plan_sha256": "d88cc4f0f99fed6e48d3d5a99317bb974ec793750241c3e495245762ca8e1298",
+      "source_root": {
+        "actual_step": 5005312,
+        "checkpoint_path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42/NCOV/source5M/last_model.zip",
+        "checkpoint_sha256": "9dc6acf410d73788f8d337924a98f20ee7ac4a4ca4a70c7f445c8b4274f2277f",
+        "episodes": 2456,
+        "epoch_counter": 2444,
+        "original_base": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_C3NT_COST11_NTERM_NCOV_H5_H10_seed42/ncov_h5",
+        "original_run": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_C3NT_COST11_NTERM_NCOV_H5_H10_seed42/ncov_h5/runs/ppo_relaxedB6_C3NT_COST11_NCOV_H5_b0.5_g1_l0.95_budgetobs_seed42",
+        "snapshot_run": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B6_NTERM_NCOV_own5M_to40M_CP5M_VAL1M_seed42/NCOV/source5M",
+        "source_training_identity": "7a2f8b00b102af7ed85eadd80041a67cf032d0662e2efa2d921712b76826b438"
+      },
+      "source_archives": "COST11_B6_NTERM_NCOV_TO40M_v1.zip/tests/native_snapshot",
+      "runtime_bytes_match_report": true
+    }
+  }
+}

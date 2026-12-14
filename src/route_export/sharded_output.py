@@ -1,0 +1,175 @@
+"""Bounded, deterministic compressed CSV parts and upload archives.
+
+Only package-owned output directories are written. Existing evaluation files
+are never opened here. The cap applies to every generated part and ZIP.
+"""
+from __future__ import annotations
+import csv
+import gzip
+import hashlib
+import io
+import os
+from pathlib import Path
+import re
+import zipfile
+
+MAX_BYTES = 20_000_000  # decimal MB, below 20 MiB too
+
+
+def checksum(path):
+    h = hashlib.sha256()
+    with Path(path).open('rb') as f:
+        for block in iter(lambda: f.read(1 << 20), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+def component(value):
+    result = re.sub(r'[^a-zA-Z0-9_.-]+', '-', str(value)).strip('-')
+    return result or 'unknown'
+
+
+class CsvParts:
+    """Keep raw bytes bounded conservatively, then check final gzip size.
+
+    The half-cap raw bound avoids compression-boundary overshoot even for
+    incompressible rows. This deliberately favors reliable small attachments
+    over reaching exactly 20 MB. Only one stream is held for each group.
+    """
+    def __init__(self, folder, stem, fields, max_bytes=MAX_BYTES):
+        self.folder = Path(folder)
+        self.folder.mkdir(parents=True, exist_ok=True)
+        self.stem, self.fields = stem, list(fields)
+        self.max_bytes = int(max_bytes)
+        if self.max_bytes < 512:
+            raise ValueError('Part cap must be at least 512 bytes.')
+        self.raw_limit = self.max_bytes // 2
+        self.parts, self.rows = [], 0
+        self._raw_file = self._gzip = None
+        self._part_rows = self._part_bytes = 0
+        self._header = self._encode(dict(zip(self.fields, self.fields)))
+        if len(self._header) >= self.raw_limit:
+            raise ValueError('CSV header exceeds conservative part limit.')
+
+    def _encode(self, row):
+        stream = io.StringIO(newline='')
+        csv.DictWriter(stream, fieldnames=self.fields, extrasaction='ignore',
+                       lineterminator='\n').writerow(row)
+        return stream.getvalue().encode('utf-8')
+
+    def _open(self):
+        final = self.folder / (self.stem + '_%04d.csv.gz' % (len(self.parts) + 1))
+        temp = final.with_name(final.name + '.writing')
+        self._final, self._temp = final, temp
+        self._raw_file = temp.open('xb')
+        # Empty filename and mtime=0 make compressed output reproducible.
+        self._gzip = gzip.GzipFile(filename='', mode='wb', fileobj=self._raw_file,
+                                   compresslevel=6, mtime=0)
+        self._gzip.write(self._header)
+        self._part_bytes, self._part_rows = len(self._header), 0
+
+    def write(self, row):
+        data = self._encode(row)
+        if len(data) + len(self._header) > self.raw_limit:
+            raise ValueError('One CSV row exceeds conservative part limit; not emitted.')
+        if self._gzip is not None and self._part_bytes + len(data) > self.raw_limit:
+            self._close_part()
+        if self._gzip is None:
+            self._open()
+        self._gzip.write(data)
+        self._part_bytes += len(data)
+        self._part_rows += 1
+        self.rows += 1
+
+    def _close_part(self):
+        if self._gzip is None:
+            return
+        self._gzip.close()
+        self._raw_file.close()
+        self._gzip = self._raw_file = None
+        size = self._temp.stat().st_size
+        if size > self.max_bytes:
+            raise RuntimeError('Compressed part exceeds cap; no oversized final artifact emitted.')
+        os.replace(self._temp, self._final)
+        self.parts.append(dict(path=str(self._final), rows=self._part_rows,
+                               bytes=size, sha256=checksum(self._final)))
+
+    def close(self, create_empty=False):
+        if create_empty and self._gzip is None and not self.parts:
+            self._open()
+        self._close_part()
+        return list(self.parts)
+
+
+def method_group(method):
+    if method in ('BCD', 'WLG'):
+        return 'classical'
+    if method.startswith('Sweep-'):
+        return 'sweep16'
+    if method in ('Strict-PPO', 'Relaxed-PPO'):
+        return 'main_ppo'
+    if re.fullmatch(r'Relaxed-B[124]-PPO', method):
+        return 'B124_ppo'
+    if method.startswith('Strict-rule:'):
+        return 'strict_rules'
+    if method.startswith('Relaxed-rule:'):
+        return 'relaxed_rules'
+    return 'other'
+
+
+def route_group(row):
+    split, source, method, stage = (str(row[x]) for x in ('split', 'source', 'method', 'stage'))
+    if split == 'test' and stage == 'Refined':
+        priority = '01_test_refined'
+    elif split == 'test' and stage == 'Raw' and method.endswith('-PPO'):
+        priority = '02_test_ppo_raw'
+    else:
+        priority = '03_remaining'
+    return (priority, component(split), component(source), method_group(method))
+
+
+def stored_zip_size(members):
+    # ZIP_STORED, no comments/extras/data descriptors/ZIP64; exact ordinary ZIP
+    # bound. ASCII archive paths are generated by this package.
+    return 22 + sum(Path(p).stat().st_size + 76 + 2 * len(name.encode('utf-8'))
+                    for p, name in members)
+
+
+def archive_groups(folder, groups, max_bytes=MAX_BYTES):
+    """Create separately readable, capped ZIPs in a deterministic upload order.
+
+    Groups are (sortable label, [(path, archive_name), ...]). A file is never
+    split inside ZIP; CSV parts have already been bounded. All contents are
+    compressed CSVs, so ZIP_STORED avoids a second expensive deflate pass.
+    """
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    results = []
+    for label, files in sorted(groups):
+        batches, batch = [], []
+        for item in sorted(files, key=lambda x: x[1]):
+            if stored_zip_size([item]) > max_bytes:
+                raise RuntimeError('One file cannot fit inside a capped ZIP: ' + str(item[0]))
+            if batch and stored_zip_size(batch + [item]) > max_bytes:
+                batches.append(batch)
+                batch = []
+            batch.append(item)
+        if batch:
+            batches.append(batch)
+        for part, members in enumerate(batches, 1):
+            final = folder / ('UPLOAD_%s_%03d.zip' % (component(label), part))
+            temp = final.with_name(final.name + '.writing')
+            with zipfile.ZipFile(temp, 'x', compression=zipfile.ZIP_STORED,
+                                 allowZip64=False) as z:
+                for path, name in members:
+                    info = zipfile.ZipInfo(name, date_time=(1980, 1, 1, 0, 0, 0))
+                    info.compress_type = zipfile.ZIP_STORED
+                    info.external_attr = 0o100644 << 16
+                    z.writestr(info, Path(path).read_bytes())
+            size = temp.stat().st_size
+            if size > max_bytes:
+                raise RuntimeError('ZIP exceeds cap; no oversized final archive emitted.')
+            os.replace(temp, final)
+            results.append(dict(path=str(final), group=label, bytes=size,
+                                sha256=checksum(final), members=[x[1] for x in members]))
+    return results

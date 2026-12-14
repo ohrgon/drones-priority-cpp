@@ -1,0 +1,17 @@
+{
+  "frozen_v3_package_sha256": "c95566029d8add8837f0c053f8f223d655e57ab8811f22f26ff3969ddb1e3cf7",
+  "prior_cpu_gate_source": "selector_controls_cpu_v2/mask_cpu_gate.py",
+  "prior_cpu_gate_sha256": "d29c0214750073f0baf8016fb0a6ecf1a455825b684e34e90aa6bb607ced1c3e",
+  "algorithm_files_unchanged": [
+    "frozen_v3/structured_search.py",
+    "frozen_v3/vendor/route_local_search.py",
+    "frozen_v3/bbox_sweep.py",
+    "frozen_v3/boundary_refinement.py"
+  ],
+  "source_statement": "Bundled v3 is byte-for-byte, excluding caches; no running server file edited.",
+  "parent_release_zip_sha256": "7f48160064487030314f790b87566e5de3ca208fa490dbeabd635a55bd91898e",
+  "v2_change": "Wrapper clock=time.process_time; separately record process CPU and elapsed wall time; no frozen engine change.",
+  "review_input_sha256": "5c42609910500b0a567948b85acbf1356ea61b2670dccebc46ff62b60e9f9d39",
+  "v2_1_parent_zip_sha256": "3807ae56abe1bb8fc0466a04e82b20069c29acb9043482b1cef031e6520868a2",
+  "v2_1_change": "Repair duplicate updated_at in queue progress; fresh package/output; read-only checks for an active previous v2 queue. Scientific protocol unchanged."
+}

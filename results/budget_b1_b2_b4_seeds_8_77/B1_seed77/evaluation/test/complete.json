@@ -1,0 +1,33 @@
+{
+  "B": 1,
+  "all_maps_included": true,
+  "cache_origins": {
+    "own_final40m_native_raw_inferred": 1220
+  },
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_B124_MATCHED_40M_seed8_77_gpu23_v1/B1_seed77/stages/stage40M/runs/ppo_relaxedB1_COST11_MATCHED_FULL_H5_b0.5_seed77__continue_to_40000000/last_model.zip",
+    "sha256": "526175323ea8f38b0331c857df191d7748d943c4d722f0d17f12b029bc9ea534"
+  },
+  "device": "cpu",
+  "effective_B": 1,
+  "failed_raw_actions_preserved": true,
+  "files": {
+    "budget_guard_audit.json": "5073010f101f709e44467eb0794fa29799898d5cb2ee9d690575030fd992c49c",
+    "identity.json": "42e9fd4c1b3219d8ea8d3a9bf3c5d5c03c9a850833cbaaff19a17212df7dc966",
+    "raw_per_map.csv": "9f93e94895ad1742fa91dc432a7a8716a273654ab59e48a37cf6f09c26ea7b85",
+    "refined_per_map.csv": "679cce7078710d47f972dfd920d14a9ee789fb02c05054c9d2bbbc3a1a5fa52d",
+    "refinement_audit_per_map.csv": "fbd6041cd1324acca414a84cdf26c3e6ccd0214f6306a109371f2d22c6b91e3c",
+    "summary.json": "4ff87792c3d58d918ed9dd66eff6b555ec82fb4804bc148335a758b271adaf9d"
+  },
+  "identity": "60e277256364cbe5b0a1e47a10a4c62e456d96aba1b71187fd5435fca4be5ac6",
+  "job_id": "B1_seed77",
+  "method": "relaxed",
+  "n_maps": 1220,
+  "optimizer_updates": 0,
+  "output_dir": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_B124_MATCHED_40M_seed8_77_gpu23_v1/B1_seed77/evaluation/test",
+  "seed": 77,
+  "split": "test",
+  "state": "completed",
+  "torch_threads": 4
+}

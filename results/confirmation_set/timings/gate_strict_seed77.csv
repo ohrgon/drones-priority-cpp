@@ -1,0 +1,5 @@
+﻿map_id,native_and_commit_wall_sec,native_and_commit_cpu_sec,reused
+test/uniform_random/tier1/all_weight_map/syn50_test_uniform_random_tier1_008_active48x29.npy,10.267090388108045,10.13145129,False
+test/directional_gradient/tier5/all_weight_map/syn50_test_directional_gradient_tier5_000_active31x48.npy,8.13491782033816,8.131266032000001,False
+test/real/map_00912_50x50_active29x44_cell18.00.npy,7.86991863604635,7.868238997000002,False
+test/real/map_03246_50x50_active29x42_cell19.00.npy,6.1583912298083305,6.156628675,False

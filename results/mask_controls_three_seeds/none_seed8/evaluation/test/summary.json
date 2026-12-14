@@ -1,0 +1,70 @@
+{
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_MASKS_MATCHED_40M_seed8_42_77_gpu23_v1/none_seed8/stages/stage40M/runs/ppo_none_COST11_MATCHED_FULL_H5_b0.5_seed8__continue_to_40000000/last_model.zip",
+    "seed": 8,
+    "sha256": "611144e08bfca74d8056d8a5ba08ede92cfce903f3db00804bbb865cf9d7b632"
+  },
+  "groups": [
+    {
+      "coverage_pct_all": 1.5386014177611596,
+      "mean_elapsed_prefix_time_sec_all": 5746.014451545986,
+      "mean_fixed_cap_completion_score_sec": 11575.216121664209,
+      "mean_fixed_cap_normalized_weighted_latency": 0.983246898823514,
+      "mean_fixed_cap_weighted_first_visit_latency_sec": 11414.893440869013,
+      "mean_invalid_action_count_all": 4067.826229508197,
+      "n_maps": 1220,
+      "n_success": 0,
+      "raw_Lw_s": null,
+      "raw_T_s": null,
+      "source": "all",
+      "success_n": 0,
+      "success_pct": 0.0,
+      "time_mean_n": 0,
+      "time_mean_population": "own_successful_maps",
+      "total_n": 1220
+    },
+    {
+      "coverage_pct_all": 1.2864709901189384,
+      "mean_elapsed_prefix_time_sec_all": 6953.880869321059,
+      "mean_fixed_cap_completion_score_sec": 13959.53439153439,
+      "mean_fixed_cap_normalized_weighted_latency": 0.9867768621196876,
+      "mean_fixed_cap_weighted_first_visit_latency_sec": 13783.403785444381,
+      "mean_invalid_action_count_all": 4884.91,
+      "n_maps": 500,
+      "n_success": 0,
+      "raw_Lw_s": null,
+      "raw_T_s": null,
+      "source": "osm",
+      "success_n": 0,
+      "success_pct": 0.0,
+      "time_mean_n": 0,
+      "time_mean_population": "own_successful_maps",
+      "total_n": 500
+    },
+    {
+      "coverage_pct_all": 1.7136919925127023,
+      "mean_elapsed_prefix_time_sec_all": 4907.218328091073,
+      "mean_fixed_cap_completion_score_sec": 9919.43954536547,
+      "mean_fixed_cap_normalized_weighted_latency": 0.9807955354233937,
+      "mean_fixed_cap_weighted_first_visit_latency_sec": 9770.09459046945,
+      "mean_invalid_action_count_all": 3500.4069444444444,
+      "n_maps": 720,
+      "n_success": 0,
+      "raw_Lw_s": null,
+      "raw_T_s": null,
+      "source": "synthetic",
+      "success_n": 0,
+      "success_pct": 0.0,
+      "time_mean_n": 0,
+      "time_mean_population": "own_successful_maps",
+      "total_n": 720
+    }
+  ],
+  "label": "No-mask",
+  "method": "none",
+  "note": "T/Lw means use only this policy's successful maps, with that denominator stated. Failures retain their native prefix elapsed time and null complete-path Lw/T. The fixed-cap latency includes every selected map at Z=ceil(5N)*t_turn. Validation180 and Test1220 never share an evaluation table. No refinement or optimizer updates.",
+  "split": "test",
+  "stage": "Raw",
+  "train_seed": 8
+}

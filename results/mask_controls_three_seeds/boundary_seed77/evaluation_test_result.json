@@ -1,0 +1,27 @@
+{
+  "cache_origins": {
+    "own_final40m_raw_inferred": 1220
+  },
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_MASKS_MATCHED_40M_seed8_42_77_gpu23_v1/boundary_seed77/stages/stage40M/runs/ppo_boundary_COST11_MATCHED_FULL_H5_b0.5_seed77__continue_to_40000000/last_model.zip",
+    "seed": 77,
+    "sha256": "5e90bfc0e1def9c3895df92810aaba13d78839ff0401fc2b681833531c58a5f1"
+  },
+  "files": {
+    "identity.json": "890e94512f0d0fc7ac034989f2e3cb0b4a7ae1535850c6ad7aa04692c65db774",
+    "raw_per_map.csv": "1c92db9c2a07fb387b16e51486ca6bd8cfa1bbce8cc73b65ffd4386e9bdf36b3",
+    "raw_per_map.json": "45e68e06de3ac0a802202c1347215876e7492458a129d5966936dedc373dcd5f",
+    "summary.csv": "8e6e3a6e6e8b5195f6ba8e72891af41bbbde177dda747582a95ced02a0036df4",
+    "summary.json": "b9ebbdbc217b158ddce0400acd47e53ee52eece5eac786aa179a6c2e3df10c05"
+  },
+  "identity": "d6d08d38dcc25ee6cc48437c63d34b21381f8cdd897e2b3a5aac013d12d7b512",
+  "method": "boundary",
+  "n_maps": 1220,
+  "optimizer_updates": 0,
+  "output_dir": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_MASKS_MATCHED_40M_seed8_42_77_gpu23_v1/boundary_seed77/evaluation/test",
+  "refinement_applied": false,
+  "seed": 77,
+  "split": "test",
+  "state": "completed"
+}

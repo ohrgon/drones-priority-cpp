@@ -1,0 +1,1 @@
+Native per-map traces remain under policies/<policy>/<validation|replication>/maps/<maphash>/{raw_trace,refined_trace}.npz. route_index.csv lists exact paths and SHA256. NEXT_UPLOAD contains metrics and receipts, not bulky route arrays.

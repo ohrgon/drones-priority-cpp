@@ -1,0 +1,22 @@
+{
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "counts": {
+    "bcd": 1220,
+    "strict": 1220,
+    "wlg": 1220
+  },
+  "stages": [
+    "raw",
+    "refined"
+  ],
+  "status": "CHECK_PASSED",
+  "strict_bcd": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter5_PRIORITY_MAIN5_BASELINE_DELTA_v3/split_by_method_20261008_171550/UPLOAD_PRIORITY_STRICT_BCD_v4.zip",
+  "version": "baseline_mask_space_audit_v1_20261012",
+  "wlg_stc": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter5_PRIORITY_MAIN5_BASELINE_DELTA_v3/split_by_method_20261008_171550/UPLOAD_PRIORITY_WLG_STC_v4.zip"
+}

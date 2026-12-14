@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-02T09:08:32.315881+00:00",
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_STRICT_BETAS_50M_v2_seed42/strict_b05/runs/ppo_progress_COST11_FULL_b0.5_seed42_to50M_v2/checkpoints/step_40001536.zip",
+    "sha256": "d4e1e43687dd2bb266116a31a1542ba7ce014dab454ed40d3b24388e58f1f32a"
+  },
+  "files": {
+    "identity.json": "acd96ef5a260bc233816163a304bb82f622b25b7abd772428956e5a6783af75d",
+    "raw_per_map.csv": "9cd5649dd897ac4b6f79ce0881f5b20917c2f9ffe4963b3767caff10f02f989e",
+    "refined_per_map.csv": "3f04f3130152126a9367756052b2b06c0346da169b835155cb0ce5a721614dc5",
+    "refinement_audit_per_map.csv": "78d0e95017d87b8f4f3f6ada14754ec967005d8e415c9eaf92fc33e40bf5dea6",
+    "summary.json": "aeeaeb523e728eebb42bfc6024f2eebf1eaac61ae0aa19d6beda6559019af172"
+  },
+  "identity": "456e2ace7419d50cff02423345d37a08c96b8d1b479362e396652a60c6ed57f0",
+  "maps": 180,
+  "policy": "strict_seed42",
+  "split": "validation",
+  "state": "completed"
+}

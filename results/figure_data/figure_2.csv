@@ -1,0 +1,5 @@
+panel,domain,route,trajectory_file,samples,T_exec_s
+a,synthetic,Strict-Refined,data/flight_logs/routes/synthetic_strict_refined_S05.csv,4344,434.7
+b,synthetic,Relaxed-Refined,data/flight_logs/routes/synthetic_relaxed_refined_S08.csv,5010,502.0
+c,osm,Strict-Refined,data/flight_logs/routes/osm_strict_refined_S17-S18-S19.csv,19750,1977.5
+d,osm,Relaxed-Refined,data/flight_logs/routes/osm_relaxed_refined_S15-S16.csv,16321,1634.6

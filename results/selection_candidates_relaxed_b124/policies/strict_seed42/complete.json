@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T09:08:32.440325+00:00",
+  "binding_sha256": "9fc5dbbbeea7dec9615d2b0343397617bc367c1cbcdb193e360a6849804102c0",
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_STRICT_BETAS_50M_v2_seed42/strict_b05/runs/ppo_progress_COST11_FULL_b0.5_seed42_to50M_v2/checkpoints/step_40001536.zip",
+    "sha256": "d4e1e43687dd2bb266116a31a1542ba7ce014dab454ed40d3b24388e58f1f32a"
+  },
+  "checkpoint_sha256": "d4e1e43687dd2bb266116a31a1542ba7ce014dab454ed40d3b24388e58f1f32a",
+  "datasets": [
+    {
+      "receipt": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_SELECTION_RELAXED_B124_CPU_v1/policies/strict_seed42/validation/complete.json",
+      "sha256": "020c60296473fcd7aba6f491b33a9f4eb62df2daa0607f92877087df6669970c",
+      "split": "validation"
+    }
+  ],
+  "device": "cpu",
+  "identity_gate": "passed",
+  "maps": 180,
+  "new900_complete": 0,
+  "optimizer_updates": 0,
+  "plan": "11c1e86f27691f3461094a0842ffcbb23c4735dde499aa25b5fbd7ec6d431409",
+  "policy": "strict_seed42",
+  "reference_gate_sha256": "5315c50a06266053fb02a27025a07631a361f05f856ad03a6e344c9a323d22c4",
+  "route_index_sha256": "171c9fcdbdf97fa33c603d87eba38496586f423831d51725976799344f99d423",
+  "state": "completed",
+  "torch_threads": 1,
+  "validation_complete": 180
+}

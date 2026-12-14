@@ -1,0 +1,11 @@
+{
+  "all_matched": true,
+  "checks": 1024,
+  "completed_at": "2026-11-30T17:59:41.517465+00:00",
+  "maps": 4,
+  "plan_id": "a0d3fa8467c1435ff93f18b0cc3d846adc9c5f2939baceb701912ef2e7c3a6c8",
+  "routes": 16,
+  "selection": "First two map_id-sorted Synthetic Test and first two OSM Test maps.",
+  "stage_rows": 32,
+  "state": "passed"
+}

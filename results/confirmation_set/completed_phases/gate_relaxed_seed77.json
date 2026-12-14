@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-01T16:48:40.155023+00:00",
+  "csv_sha256": "a1ca643722a3dcb6b5f60aaab4b9adf946313601bd850f60a26049f0eddfece8",
+  "identity": "336b88b48976a34907d531eb29762ab389c360ffcd5ab1e6fc6024c3b1f3e5a1",
+  "maps": 4,
+  "phase": "gate_relaxed_seed77",
+  "rows": 8,
+  "state": "completed"
+}

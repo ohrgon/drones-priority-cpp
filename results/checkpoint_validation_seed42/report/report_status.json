@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "joint_fixed_n": 169,
+  "milestones": [
+    1,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "model_fixed_n": {
+    "relaxed_b05": 169,
+    "strict_b05": 180
+  },
+  "version": "strict_relaxed_exact_curve_v5_20261010"
+}

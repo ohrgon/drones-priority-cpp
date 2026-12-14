@@ -1,0 +1,22 @@
+{
+  "failure_inclusive": true,
+  "optimizer_updates": 0,
+  "raw": {
+    "all_map_mean_Ltilde": 739.9863113956769,
+    "all_map_mean_Tdagger": 1729.9492132289583,
+    "n_maps": 900,
+    "n_success": 883,
+    "success_rate": 0.9811111111111112,
+    "successful_only_mean_Lw": 739.3196799518205,
+    "successful_only_mean_T": 1712.1387196341184
+  },
+  "refined": {
+    "all_map_mean_Ltilde": 712.1114944132532,
+    "all_map_mean_Tdagger": 1630.4287265646597,
+    "n_maps": 900,
+    "n_success": 883,
+    "success_rate": 0.9811111111111112,
+    "successful_only_mean_Lw": 710.9082017137897,
+    "successful_only_mean_T": 1610.7022100102579
+  }
+}

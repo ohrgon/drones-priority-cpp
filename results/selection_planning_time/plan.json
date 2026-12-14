@@ -1,0 +1,746 @@
+{
+  "cancelled_L0_S0_are_dependencies": false,
+  "candidates": [
+    "BCD",
+    "WLG",
+    "Sweep-full-NW-rows",
+    "Sweep-full-NW-columns",
+    "Sweep-full-NE-rows",
+    "Sweep-full-NE-columns",
+    "Sweep-full-SW-rows",
+    "Sweep-full-SW-columns",
+    "Sweep-full-SE-rows",
+    "Sweep-full-SE-columns",
+    "Sweep-trimmed-NW-rows",
+    "Sweep-trimmed-NW-columns",
+    "Sweep-trimmed-NE-rows",
+    "Sweep-trimmed-NE-columns",
+    "Sweep-trimmed-SW-rows",
+    "Sweep-trimmed-SW-columns",
+    "Sweep-trimmed-SE-rows",
+    "Sweep-trimmed-SE-columns",
+    "strict_seed8",
+    "strict_seed42",
+    "strict_seed77",
+    "B1_seed8",
+    "B1_seed42",
+    "B1_seed77",
+    "B2_seed8",
+    "B2_seed42",
+    "B2_seed77",
+    "B4_seed8",
+    "B4_seed42",
+    "B4_seed77",
+    "B6_seed8",
+    "B6_seed42",
+    "B6_seed77",
+    "straight"
+  ],
+  "clock": "time.perf_counter and time.process_time",
+  "cpu_threads": 1,
+  "excludes": [
+    "map and model loading",
+    "output",
+    "reference-file hashing"
+  ],
+  "gpu_use": false,
+  "hardware": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "cpu_model": "Intel(R) Xeon(R) Silver 4214 CPU @ 2.20GHz",
+    "logical_cpu_count": 48,
+    "platform": "linux",
+    "python": "3.10.18 | packaged by conda-forge | (main, Jun  4 2025, 14:45:41) [GCC 13.3.0]"
+  },
+  "idle_gate": "terminal status + released locks + no related process; candidate receipts remain separate",
+  "includes": [
+    "candidate construction",
+    "refinement",
+    "native replay verification"
+  ],
+  "manifest_sha256": "ee04a48197837d030f12a88d8069e0732c8785fd614252affebd88894d25af4c",
+  "maps": [
+    {
+      "initial_pair_id": "2874ace04f353741428a7fbb8c6720b660e0028c0f8448b3bec32c8109eb8f07",
+      "map_id": "replication/syn50_rep20261201_band_gradient_tier1_000_active34x46.npy",
+      "map_sha256": "1e946c1955a858711143627de5ee28bcfcaa271d96b75ffa4b6097c9e818f9ab",
+      "pattern": "band_gradient",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "56913ea632e4d5a40da95d78553708a645b0fc749b301911dfb9d887576ffc5f",
+      "map_id": "replication/syn50_rep20261201_band_gradient_tier2_000_active40x30.npy",
+      "map_sha256": "665ff4a5e9b82bc287f1cf7d957ee626755f9e8979061ddee627253dd84b0ca8",
+      "pattern": "band_gradient",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "7e96d2d8ba5e2a9ac8c066d9dc9b384af0f6ac98f067a33846de37a4e1dd2354",
+      "map_id": "replication/syn50_rep20261201_band_gradient_tier3_000_active34x30.npy",
+      "map_sha256": "4239b1e4334336797eed0ac73c3354cad46c9e88af9aa18383ea59b862f337bf",
+      "pattern": "band_gradient",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "2061925c56d1a295e7cf0335969601604fd72caaa8c58c850e2820127ecefe14",
+      "map_id": "replication/syn50_rep20261201_band_gradient_tier4_000_active36x41.npy",
+      "map_sha256": "e9cdbfa654a20690173cccd647b062822f4c390f908aca8e050a5d6d9a648be9",
+      "pattern": "band_gradient",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "cc98eddbc146c20e71878bfc9f47d4c5f3bf170f0d5a01464fc6d287c5b7a92b",
+      "map_id": "replication/syn50_rep20261201_band_gradient_tier5_000_active37x45.npy",
+      "map_sha256": "ed2548e5ccc8e1ccc2f372f9b76330da6d3ac8e9823aacf73aa708ab223ecb41",
+      "pattern": "band_gradient",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "28445262c2ca44e08313a6efe3488caaefe0e1c0ca2b834f0728e69e5d4d36bc",
+      "map_id": "replication/syn50_rep20261201_barrier_split_tier1_000_active35x34.npy",
+      "map_sha256": "8b9cec2fd014ecce4229925ac5e82804146c1ca7b990f2f91b71597d82ac7909",
+      "pattern": "barrier_split",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "d025aa647def82383a6386229879c5cb76f2c1a75f47c0d77f0c4d46f529086e",
+      "map_id": "replication/syn50_rep20261201_barrier_split_tier2_000_active25x40.npy",
+      "map_sha256": "fca7e65dbaffc864284a4a8262e9967a8bc63da8a118aaae4f7cd876b2f58ece",
+      "pattern": "barrier_split",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "a92e5d5e8ed6edc3694ded28d636c1eec44209d31ca4deb09074e38764e130c9",
+      "map_id": "replication/syn50_rep20261201_barrier_split_tier3_000_active35x25.npy",
+      "map_sha256": "f9a96fcb9e084996667d140ea7d29b9335792d8da0e603e852fecd4c07734cd2",
+      "pattern": "barrier_split",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "a34e2739c33502008618a1353c9b761d1ad0c5127a5cd9414bb730b20fb3945b",
+      "map_id": "replication/syn50_rep20261201_barrier_split_tier4_000_active28x30.npy",
+      "map_sha256": "012834e14a7996083936e731c09ad4622b00d5650cbd1cb6f11624fd1648a129",
+      "pattern": "barrier_split",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "c469c55dba25901e463918893e9a32b39c09241c63bc7e5ca0d0376fe182a668",
+      "map_id": "replication/syn50_rep20261201_barrier_split_tier5_000_active25x28.npy",
+      "map_sha256": "ad54836dd15954555fb8b174144b75a839cf70d1d34c61d737a577109c334091",
+      "pattern": "barrier_split",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "69240244dd994dcffe014f78634c748091dcac4f7368d357897652141a334efc",
+      "map_id": "replication/syn50_rep20261201_branching_corridor_tier1_000_active46x27.npy",
+      "map_sha256": "67242f543ec81d83fb43878e5f9e878e91954567dce49915385313b0087e8bbd",
+      "pattern": "branching_corridor",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "8b4015e58f2116a85b5cecca2b8714b7750ebb876ccfce4532f3a929a2e778d1",
+      "map_id": "replication/syn50_rep20261201_branching_corridor_tier2_000_active25x49.npy",
+      "map_sha256": "d836b388f92d92f485cf43ee8dd0b10e441b53be4b7c13e0c0dff6a559994bfe",
+      "pattern": "branching_corridor",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "4e9b7f3d34010300daa8861d79a4bccc05da75ee32fb640307fe86f36a9a3eba",
+      "map_id": "replication/syn50_rep20261201_branching_corridor_tier3_000_active30x30.npy",
+      "map_sha256": "32327a21ce3bb7c9bee89fc9c63953c78e8ace20c290020181093a82df9db891",
+      "pattern": "branching_corridor",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "3c61a914bfc255ac14438b90f19261f8f00c01ce4ade300464a618354a052e8c",
+      "map_id": "replication/syn50_rep20261201_branching_corridor_tier4_000_active34x38.npy",
+      "map_sha256": "351da8d1393154912c832d38677e7b53d8f47c2b7d80f39c9bab0d2674afb293",
+      "pattern": "branching_corridor",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "9db7c784f4b36be15c92f035e7184786cc3196326c8947c204a6d558ae10972d",
+      "map_id": "replication/syn50_rep20261201_branching_corridor_tier5_000_active47x33.npy",
+      "map_sha256": "c1473cc64f7d0fef709cf46987887c2c862deb4116d787af1e26a997b5e1e7f9",
+      "pattern": "branching_corridor",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "f40fcc786e8354ccb264e35e3077caf272047d51b2019247a8dddd06e7c33e8d",
+      "map_id": "replication/syn50_rep20261201_checkerboard_sparse_tier1_000_active36x49.npy",
+      "map_sha256": "aa0c3b7cff60207dbc24b5bc905ae64be12505b9b4301088c3964a3b0e944ad4",
+      "pattern": "checkerboard_sparse",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "4410558a80b2c08159f1cd01bc013d6b4d07fd3b3ac7d3c93bca7f97171c5922",
+      "map_id": "replication/syn50_rep20261201_checkerboard_sparse_tier2_000_active29x27.npy",
+      "map_sha256": "a3a08663a78b9334fdac61d7ecbcc7b685c594e6ce7df68b11e2592d05c8ee6e",
+      "pattern": "checkerboard_sparse",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "b56638abcfebc2f022726af00c60a2a62f8ff5d6aa84e6cd3344ebf398eebfb0",
+      "map_id": "replication/syn50_rep20261201_checkerboard_sparse_tier3_000_active37x39.npy",
+      "map_sha256": "27ddb13d52a4ca6e245a4a61d490d44e13002279e0d150a278bf71cf8fbaab78",
+      "pattern": "checkerboard_sparse",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "582a53827cda4c5f85fbfefc49447e9105ef82b6d9a35b815dfccf4e53b44b72",
+      "map_id": "replication/syn50_rep20261201_checkerboard_sparse_tier4_000_active45x45.npy",
+      "map_sha256": "79841a327a3f8104cd9717ff3037e107800aa3819eda14aed597d963543d1903",
+      "pattern": "checkerboard_sparse",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "359fe326dcd624d7d4d1e13bf10499439c59700a5420bef3f6fcc275b03a1345",
+      "map_id": "replication/syn50_rep20261201_checkerboard_sparse_tier5_000_active48x36.npy",
+      "map_sha256": "ccd6b734ff758c790cff0f8d4be445b99556c66ad2ec92506478e5d88639b190",
+      "pattern": "checkerboard_sparse",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "2d3cbca922146186651f9562372e51952d311d4523897a3bd946fbacd3dd3951",
+      "map_id": "replication/syn50_rep20261201_crescent_open_ring_tier1_000_active46x30.npy",
+      "map_sha256": "3a472d42d5883731d1df477b440bfb1612dcc3db6fe2315c689908214335a56b",
+      "pattern": "crescent_open_ring",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "b86d54122540da97931cca6a4dc5635cfea9a67fdf4801486bdccbae50887d12",
+      "map_id": "replication/syn50_rep20261201_crescent_open_ring_tier2_000_active31x43.npy",
+      "map_sha256": "10b70cece110aba56cc156a4e432b668999dce18c0f028dd4a9cd96b9dd30404",
+      "pattern": "crescent_open_ring",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "f5746d56a0ff0b95ff2ef31696b106689dd7d931684b970116c54e6846e71f65",
+      "map_id": "replication/syn50_rep20261201_crescent_open_ring_tier3_000_active36x35.npy",
+      "map_sha256": "0e02a1d068cda01412aa503d05b9dca1c59c3914d97337486b74d21b3a8e5b65",
+      "pattern": "crescent_open_ring",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "d79d0652ffdf3a21a1efd40a2a74c7c33d6010022e2cec5ee2ac001ee1017d72",
+      "map_id": "replication/syn50_rep20261201_crescent_open_ring_tier4_000_active40x26.npy",
+      "map_sha256": "816f3700dfbcc92029d4d3946812249446b536ee1522874b7e2cf42bc7d1f207",
+      "pattern": "crescent_open_ring",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "e57cd8aa6289424830104d30c77b18850e8158bbbcc69877d005f02b51a5cda6",
+      "map_id": "replication/syn50_rep20261201_crescent_open_ring_tier5_000_active36x28.npy",
+      "map_sha256": "86fa0a5082d1637603607a7c87c461fdba22f8c8818c7140a76510d345d09214",
+      "pattern": "crescent_open_ring",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "61d1619b4e0775c2e2dd5bb7b7e35781031b878ace0d1b20fa18337ef7ad897e",
+      "map_id": "replication/syn50_rep20261201_directional_gradient_tier1_000_active35x45.npy",
+      "map_sha256": "82e24a9063a58a358e72f19b8948fad478bed94fd9bbbd82391cfcd0ab369e8c",
+      "pattern": "directional_gradient",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "95d736c344e9f97cd6671fb274a99ee9c0afc8babcdab243c2d928f3f2f99e1b",
+      "map_id": "replication/syn50_rep20261201_directional_gradient_tier2_000_active40x40.npy",
+      "map_sha256": "2461ef2fab45baade8c4f980e0105e8ab09b1ece257b3ce508b8ebdbe04c18b3",
+      "pattern": "directional_gradient",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "f2bdf86cf568cb2bbd0a7bcade0560e1e15a51e0275839cfb0b671389afffeaf",
+      "map_id": "replication/syn50_rep20261201_directional_gradient_tier3_000_active28x32.npy",
+      "map_sha256": "5ece70cb22123b62453f3e2446c7132e717f4885ea7967637d8df471c41e537b",
+      "pattern": "directional_gradient",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "bd473e73ae229e943f509e637b8bcdbc9b4dd1a4e7460169bd1c70a6419ddcd0",
+      "map_id": "replication/syn50_rep20261201_directional_gradient_tier4_000_active34x46.npy",
+      "map_sha256": "a073c5cff0d3f7c2dbdbe93d3fa879c1a029d6050d7cd3bbe6add5f6c2cc3f45",
+      "pattern": "directional_gradient",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "d6242b60c1983b335b56c90683a0041ad7adb40b54872af7091337d49124b9cc",
+      "map_id": "replication/syn50_rep20261201_directional_gradient_tier5_000_active40x34.npy",
+      "map_sha256": "3bee3d403621547285ff9156896a8cef64d31766218fc827d8731e01cce5b670",
+      "pattern": "directional_gradient",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "1374f8ed0f22309ddb075cb86ca5967ffa7874b0f683297f67e90b98aa9dc9de",
+      "map_id": "replication/syn50_rep20261201_edge_frame_tier1_000_active35x40.npy",
+      "map_sha256": "ec32867b70e18889800cfcef2e0e2b7a29cd34fabb75eda3a1091e4a7f3bf172",
+      "pattern": "edge_frame",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "64c2c41ff6a25fb55df0286e42fd12e7298f1c13c0ff76c942ed31066095b88a",
+      "map_id": "replication/syn50_rep20261201_edge_frame_tier2_000_active31x30.npy",
+      "map_sha256": "2cb449f300a98cce5e416b8489686e9740d5f2cb6abb427f7488cc43d44ab3c3",
+      "pattern": "edge_frame",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "8d77f69b0270270258cdd1d0a88c5f151dddc6601df2944c535ab6bcccccd3e9",
+      "map_id": "replication/syn50_rep20261201_edge_frame_tier3_000_active37x43.npy",
+      "map_sha256": "12da8e86926b5455d1c5b8fb1c3daef92dd691c2f2f865c24ea0dc2d5a92e473",
+      "pattern": "edge_frame",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "985f602d51cbd8a106a89edc2f41927b899edbd6b417fabec26dffd5b6acc83c",
+      "map_id": "replication/syn50_rep20261201_edge_frame_tier4_000_active26x47.npy",
+      "map_sha256": "d7272dbf042f3cd9af28a5c64399e466b2a0d260d1675b4b8e458a272d90c784",
+      "pattern": "edge_frame",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "f54b96d3d02be43ed5b2658e0fd187875767deb4a7fe90ca50d93f2da33396af",
+      "map_id": "replication/syn50_rep20261201_edge_frame_tier5_000_active43x36.npy",
+      "map_sha256": "1798c7efe4a72763b144497409335915e8af155e0e06f7c9da2ac54b2b9280e3",
+      "pattern": "edge_frame",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "7f56faf9f960aba159461617c166d2be9983383e0855b35d239c91d3a7ab9ee7",
+      "map_id": "replication/syn50_rep20261201_island_chain_tier1_000_active42x28.npy",
+      "map_sha256": "2a4d23aadbf7f78f79966e7265168c0f04c1b5f513abe432a814d64dfc93c7b1",
+      "pattern": "island_chain",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "103965c1822389466aa396a68e1fc91f4355cffc8fe80c04f70b9e98aeb60d67",
+      "map_id": "replication/syn50_rep20261201_island_chain_tier2_000_active41x47.npy",
+      "map_sha256": "a1cec062837be04cf2aff97ce29922bcc4744c7d64d25933aefa9ba4588c53d4",
+      "pattern": "island_chain",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "fe8403014b57137962b357bb7619c7609a854258b0feeda52e8dfd2328e26384",
+      "map_id": "replication/syn50_rep20261201_island_chain_tier3_000_active37x46.npy",
+      "map_sha256": "254166f1ec7c4931647c83a6da78b51c934eded3fa62efa7e78ca777f6d90680",
+      "pattern": "island_chain",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "aaf50bec227d26abf8ab429fdb01ccbad01ebb6f0919aa24e4bc7274feb071b2",
+      "map_id": "replication/syn50_rep20261201_island_chain_tier4_000_active36x37.npy",
+      "map_sha256": "b302246558fafd588d3f84dc51b3f7292afeb2bf409ac0667128ea442070f302",
+      "pattern": "island_chain",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "68b2b38b66865885b43ade050bc26823f07d8173fad8b13a2f2b1b2bbd0d48a2",
+      "map_id": "replication/syn50_rep20261201_island_chain_tier5_000_active26x28.npy",
+      "map_sha256": "e65f02c8e5f71aee0e875aa8c38e04a185ebed3b41b60d1c0f714557c031c8b4",
+      "pattern": "island_chain",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "a07c0d74f4ea222dbef7cdb6d17de3c2952505aae5be4a6b90005b2da8ecb6f9",
+      "map_id": "replication/syn50_rep20261201_linear_corridor_tier1_000_active33x40.npy",
+      "map_sha256": "0dcfa1847ce3a3bbf2dd9704cd9c6a0ac41b9d51a8b4726a102b14aa976392f1",
+      "pattern": "linear_corridor",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "833035285374e382bdf19577b5e76a4bb82d554fbe17940a0ed3892028efce21",
+      "map_id": "replication/syn50_rep20261201_linear_corridor_tier2_000_active41x33.npy",
+      "map_sha256": "2cd76c5575956d6d8edeff62e58e402ba329cd0964eb600096828d0c59f1a981",
+      "pattern": "linear_corridor",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "9fac822502c5fe8b5cd2dfb81a1603e24c88e6298da34c383a23f01a2084dfb8",
+      "map_id": "replication/syn50_rep20261201_linear_corridor_tier3_000_active48x32.npy",
+      "map_sha256": "f18082c5e721bef8aa15b976f9d53cee7e77cf83664f24b255ace6807a8d1360",
+      "pattern": "linear_corridor",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "653b2d951625bd2f41d7c8518de2a2ddaedd4d6f2a2adc0f632d8ab44e5c530d",
+      "map_id": "replication/syn50_rep20261201_linear_corridor_tier4_000_active41x28.npy",
+      "map_sha256": "2de62f57e2d43407f4678dd714fc8dc624acdacee7ef7a7bfc704d74061f728d",
+      "pattern": "linear_corridor",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "83110a288c7882b46cbaf7336d0ad445d84e4b5573e3b2fac1ac1fdcb4740271",
+      "map_id": "replication/syn50_rep20261201_linear_corridor_tier5_000_active42x31.npy",
+      "map_sha256": "fd430d85761b584b659177307852fdafcf389fc0e3d238ece6c1909bff57dd44",
+      "pattern": "linear_corridor",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "55877f883834b85275793410b20710e8282bcd5d76f03c903f03dfdc2a19b6c5",
+      "map_id": "replication/syn50_rep20261201_multi_cluster_tier1_000_active40x30.npy",
+      "map_sha256": "fb8f4db2255552cde5aeeac8af5c2240978c83cfec251387edb4e4500adeb6d7",
+      "pattern": "multi_cluster",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "9df30c5071dc6831cb31b8a2629055ee4e1aec5da0ecd40a18f05f183c3995b9",
+      "map_id": "replication/syn50_rep20261201_multi_cluster_tier2_000_active37x44.npy",
+      "map_sha256": "a4fe56392948491df7c30e60cc8c024960107128416056e60ab500babcd303b4",
+      "pattern": "multi_cluster",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "ecec8e2833ded8e85ba6f76ca7aa910c6151331e3b66b8a42aa3c77e3ca363c8",
+      "map_id": "replication/syn50_rep20261201_multi_cluster_tier3_000_active48x40.npy",
+      "map_sha256": "5040c7790a907cca92544603169a78f3512a169eb2ea443419fed5d80ad58cb9",
+      "pattern": "multi_cluster",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "72ace664823dcef78dd11e0fd1f36ad102bb2ec53fdb164871079fe50b51f1ce",
+      "map_id": "replication/syn50_rep20261201_multi_cluster_tier4_000_active36x35.npy",
+      "map_sha256": "552be067e3e9e3d0f7890be8292b3dae77c6d3a923ecf0550d7f43a2a23ba69a",
+      "pattern": "multi_cluster",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "a3927b36a8b1be1e65ed10a9be73d46bac3381b0d7f4079b6ffffa9c439bb75e",
+      "map_id": "replication/syn50_rep20261201_multi_cluster_tier5_000_active39x48.npy",
+      "map_sha256": "f989f383b99cc972ef5a6dcc69f98f5d6761911d59cf62159898ef8449c6967d",
+      "pattern": "multi_cluster",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "40497b965248adb13211679a5c04370449799a439cc4c335227215c030e429c6",
+      "map_id": "replication/syn50_rep20261201_perlin_patch_tier1_000_active44x38.npy",
+      "map_sha256": "29d32ae2c0a408464f38cb1961114761134cf35d24f23a44fc106fdccbf3774a",
+      "pattern": "perlin_patch",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "4899a5187a4f8372f1518c7d25de30a3a1b9554f9c37e7fa76e4f4d5b465868b",
+      "map_id": "replication/syn50_rep20261201_perlin_patch_tier2_000_active43x27.npy",
+      "map_sha256": "daabaa2fa51a839e36bce1801839b6e03ea11c647a18f13ff5a98e66d817e4f6",
+      "pattern": "perlin_patch",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "224378b49b0bc8e2e9e68297ef5d5796bd9b16b9d857d329e9c0a1e1558778ed",
+      "map_id": "replication/syn50_rep20261201_perlin_patch_tier3_000_active48x27.npy",
+      "map_sha256": "8467b7bde933c6f18d72edd11dd8f04ffe22456f330a6a8d28c302b2c7915891",
+      "pattern": "perlin_patch",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "e0af2634222925ac37733b44f1f29106313833de86a8c621085b2219fec4f1a8",
+      "map_id": "replication/syn50_rep20261201_perlin_patch_tier4_000_active38x49.npy",
+      "map_sha256": "9f3935d4f37e4c07ae5ff8dbc9daa8a898d054ab30e8ec185e58e2e04aa6b2ab",
+      "pattern": "perlin_patch",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "a861d7ae8d6d3ed03bc9811eb6777f84b010f779531864e658d32eab51659cc5",
+      "map_id": "replication/syn50_rep20261201_perlin_patch_tier5_000_active39x49.npy",
+      "map_sha256": "da733a05f12c27b25362ba315cc9f5dc14098b9fb5bc7e1c424109539633f3b0",
+      "pattern": "perlin_patch",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "90cc5ff2c4c5b281b59b664b58652b1c6c490a8149cb24fa758ec7a673fdd4ae",
+      "map_id": "replication/syn50_rep20261201_perlin_ridge_tier1_000_active28x45.npy",
+      "map_sha256": "254d02fe95efc7392c4ec3da501559e81b20c8f7522e7c066ad78982ed84a3bf",
+      "pattern": "perlin_ridge",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "8d50c0a221351c7ab7a50d65edb55d62a3ee6e1ca59e464ac9c79f197c749756",
+      "map_id": "replication/syn50_rep20261201_perlin_ridge_tier2_000_active40x47.npy",
+      "map_sha256": "bf95c7336b07681c58ec9e165816c94ca70ec6fe68c56913614f4c248ee5ad7b",
+      "pattern": "perlin_ridge",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "763fbf00bda160df31a3b40f303d41ac1005d2f22e575662fbc4e1d4f62d1b50",
+      "map_id": "replication/syn50_rep20261201_perlin_ridge_tier3_000_active37x29.npy",
+      "map_sha256": "5acc3a7bc27df1e12eca6c633a9c5f89f93388aea9bb5ac92dec221ace256eaa",
+      "pattern": "perlin_ridge",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "962140fe591140ea921fc49250df0b61051ad7ed6483200386bfd6b85820fea8",
+      "map_id": "replication/syn50_rep20261201_perlin_ridge_tier4_000_active34x26.npy",
+      "map_sha256": "3dc02f6c3b2436f9802ee2f09712c8649bab5f3e6eff924e355df21c85a93526",
+      "pattern": "perlin_ridge",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "ef0ca4eef0b1691ef4a234606ac8976633a1a46d33e34f4eb50643c8f8330a29",
+      "map_id": "replication/syn50_rep20261201_perlin_ridge_tier5_000_active33x33.npy",
+      "map_sha256": "d09c29a32454987687eae02ac52eff6193abbfbb832f1f7023810d8ee9587c46",
+      "pattern": "perlin_ridge",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "9718a903295532c61147eb20eff8eab0a9ece29a564ca9ab57ed29df2229bdcf",
+      "map_id": "replication/syn50_rep20261201_radial_decay_tier1_000_active29x37.npy",
+      "map_sha256": "dc073ccc5c29d3e130d5c1c2963b37489926711b17eaf8f52caa502f692d4853",
+      "pattern": "radial_decay",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "96aa17a9cfd07a9002b6700023ac2372ad04b3b0439e6a95e2bddb895f76b3c9",
+      "map_id": "replication/syn50_rep20261201_radial_decay_tier2_000_active30x35.npy",
+      "map_sha256": "0ecfea30b2bb62b2992e5fdf6ef8e1283dce1f12c54600ddd6373272c6072d77",
+      "pattern": "radial_decay",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "32b89ab28dee6f0df9de48e92363555e8122f86b5a05922c56e46d9570cdcf87",
+      "map_id": "replication/syn50_rep20261201_radial_decay_tier3_000_active25x37.npy",
+      "map_sha256": "1d2c7ed50f80fcfdf3affc7bc43f12c32bd45bdec6a384f02bb7f25d77ea39fe",
+      "pattern": "radial_decay",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "95d7c3668bd22c2d901eb1d816592c818f6dc0bd7979e3a59a4879466c9e26da",
+      "map_id": "replication/syn50_rep20261201_radial_decay_tier4_000_active46x32.npy",
+      "map_sha256": "63717880b91f79bdc4df888e7c0ad6b60a78562fbaa273621fbe774fdf181c4c",
+      "pattern": "radial_decay",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "a746f55c027d12ea78c51c8f8782c357217b80ea99744991bf789585f9bc8475",
+      "map_id": "replication/syn50_rep20261201_radial_decay_tier5_000_active36x32.npy",
+      "map_sha256": "f4bc9b45dd365e00fbb2e042f263874696f8d6960d5f73b09da57b4cc3f81186",
+      "pattern": "radial_decay",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "9301dafb1a75c1ac420c13cae1200e5a17572a9650383d43077d07f9e768f348",
+      "map_id": "replication/syn50_rep20261201_ring_loop_tier1_000_active48x25.npy",
+      "map_sha256": "35a127123b0b742fd1d23aaa0885279109079985c75b5cc8cf76b3184f5322a0",
+      "pattern": "ring_loop",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "0d155910af5bbd439b57fba3f6860ae598836ddadb93ea3302de4478a045d973",
+      "map_id": "replication/syn50_rep20261201_ring_loop_tier2_000_active31x40.npy",
+      "map_sha256": "c29e39ca282d3660099aa9590cdbc9431b3ef28b7ab3210c1b5be92514693248",
+      "pattern": "ring_loop",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "72f6a543c60abd16c05b06549544b73cfd65f9538504ef9a2d89bca970a25b1e",
+      "map_id": "replication/syn50_rep20261201_ring_loop_tier3_000_active30x36.npy",
+      "map_sha256": "894bf9b80048170e4c8623dfdc47ead6f34b50d49d98092d70737f0a7fc5fdea",
+      "pattern": "ring_loop",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "8c063a0928a6e716b6321ba51e26215fc3556a8c27e03560e5b215ddf13266af",
+      "map_id": "replication/syn50_rep20261201_ring_loop_tier4_000_active41x37.npy",
+      "map_sha256": "d9ad282adfeaec693af7b161f4fea7b7efdf2dc8ba6d98a038d40c9d78919508",
+      "pattern": "ring_loop",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "47f2d3d060823bfa0c38c59e4fcfc1e3857c6ed1a07b385d32078abd14eb6f7c",
+      "map_id": "replication/syn50_rep20261201_ring_loop_tier5_000_active25x46.npy",
+      "map_sha256": "62e2bdf938b6ac51bc6826ec53d6991046c45b60e27c0319e01f7b19317e88f2",
+      "pattern": "ring_loop",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "5f8a9ac165e32e21393d63a15ee4f75910af1aa655c163ca3a097e65cd7e2a1e",
+      "map_id": "replication/syn50_rep20261201_serpentine_corridor_tier1_000_active36x46.npy",
+      "map_sha256": "d5dedf3bbd03b805e7e79525eafec2b2fe8c14dfecc76fc7f2efcaa46d3cf5ec",
+      "pattern": "serpentine_corridor",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "1fc8ae7cbe465d433fea0e46cf325f443ced4996516e077e0b4a9d3908ba7b80",
+      "map_id": "replication/syn50_rep20261201_serpentine_corridor_tier2_000_active37x44.npy",
+      "map_sha256": "093b6701e7f2092e7c0622d26a8015b0d4a400340d90dd7079f2146c5577eff0",
+      "pattern": "serpentine_corridor",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "a8b9779638dbdb43f4d160a60e85e841e75e0a53de9b677a9ea6ac05ef3f8aa4",
+      "map_id": "replication/syn50_rep20261201_serpentine_corridor_tier3_000_active29x44.npy",
+      "map_sha256": "ea487a76c5cb6b82cf8ddd82c8a953c2c00b4c60659d7e0cefe272799992d19a",
+      "pattern": "serpentine_corridor",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "4cd8c1958d0b3bb0e1ead115b156335dcb2bfa995388e30e1e4720264976f839",
+      "map_id": "replication/syn50_rep20261201_serpentine_corridor_tier4_000_active28x38.npy",
+      "map_sha256": "a520a985fb075d5a8a5c7a8c41d2825005d5fe5b775394a78a1adf5cf287ea79",
+      "pattern": "serpentine_corridor",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "6b82193dac474ff005bb9f3a5630bcc48b6db2ea45d84574888e8599f0004790",
+      "map_id": "replication/syn50_rep20261201_serpentine_corridor_tier5_000_active27x48.npy",
+      "map_sha256": "e2f3b836526fc135aee7246b4ec14caa8a521a7f003ea01ad0051fbfa640b406",
+      "pattern": "serpentine_corridor",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "5764f2ac9110b4f0b24c98412356cea63104d93c4c1e7b2c153f1b0d57acfee2",
+      "map_id": "replication/syn50_rep20261201_single_cluster_tier1_000_active37x29.npy",
+      "map_sha256": "977247ee70e129ffa664a29502939cc9a37a0d4700be982472b8735d84ea8ad2",
+      "pattern": "single_cluster",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "52edc44b23c7fe061bcf54fe28bb7dcbc8f7bbd5c2ccf164b0eca3665b371515",
+      "map_id": "replication/syn50_rep20261201_single_cluster_tier2_000_active26x45.npy",
+      "map_sha256": "24e3677c9cb5650c34ec9c73d741e97eafa33fa4ad3170be3f1c3885a268cfcc",
+      "pattern": "single_cluster",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "d403d6f8a2bbd1d3fd153f0c9d2bffb2054e0ac0e2b6bb4baaf4d47da9e5ca4c",
+      "map_id": "replication/syn50_rep20261201_single_cluster_tier3_000_active39x47.npy",
+      "map_sha256": "95813cdcdd33f8d6d033c289daf50f2e1009b603f2f6fb0bbf5d9f9a0cc3f1ac",
+      "pattern": "single_cluster",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "842156a711f4fc8ee097e66c8dd66b41d7c509e5da10c8967149b63e0cd9763a",
+      "map_id": "replication/syn50_rep20261201_single_cluster_tier4_000_active37x27.npy",
+      "map_sha256": "ac479559158640ccd101d853e5858aeaf7eb38101a7ae7ec3695a750b619373b",
+      "pattern": "single_cluster",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "135465cec5734c19d5c03be35f0d99e94ebed6923f2b7d30cb274445fd623012",
+      "map_id": "replication/syn50_rep20261201_single_cluster_tier5_000_active25x34.npy",
+      "map_sha256": "1b66d551dda88dd149bd5445223a7c978330856cb9f6d2858c3624f1e50a4a00",
+      "pattern": "single_cluster",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "7dfdc1ac097213b7b31efa09eaf7220d42bcc09e7071d42d488fc62fbd6c1791",
+      "map_id": "replication/syn50_rep20261201_uniform_lattice_tier1_000_active37x25.npy",
+      "map_sha256": "973dbe69eebabd4f43f4f32aa4042b4572c99670befaa17a1ce9cff99446f8f0",
+      "pattern": "uniform_lattice",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "0eb36512cc4e82f38ef98893ec4603b0e16519c0f535f6ff99790faa30bd72ee",
+      "map_id": "replication/syn50_rep20261201_uniform_lattice_tier2_000_active41x28.npy",
+      "map_sha256": "04f3b176e3d8eefe47b3fbf88001295975ae41b20b6fe3f8dec667bb8f7ef63c",
+      "pattern": "uniform_lattice",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "c2fb56b84aea35a46286ac2c05464b51e6170b236b138855fe6369f91a17d219",
+      "map_id": "replication/syn50_rep20261201_uniform_lattice_tier3_000_active26x40.npy",
+      "map_sha256": "d2b4cdd96282c0c1af1fb3aca5db5d6cff8778639311310448657b75c1cd4195",
+      "pattern": "uniform_lattice",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "a21eae1c06cdbaacc291de74da011884ea501e8bf2b74dd0728769e80e7dd65f",
+      "map_id": "replication/syn50_rep20261201_uniform_lattice_tier4_000_active29x49.npy",
+      "map_sha256": "b9d9853fa2f10d0a2b8da8b7e23edc6968076bd00f985f255055c6d454cf127b",
+      "pattern": "uniform_lattice",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "c00b873a9491577aa62d02e37cf5367ee3022cd6117ecc80a3b51cd34663ed1f",
+      "map_id": "replication/syn50_rep20261201_uniform_lattice_tier5_000_active29x40.npy",
+      "map_sha256": "a94ab7a77ab23f1186f902c5cda58b7fb4c177a8a34b78bc8b09cdadcda77d3b",
+      "pattern": "uniform_lattice",
+      "tier": "tier_5"
+    },
+    {
+      "initial_pair_id": "ad227c42b7dd5cf116d6a70410949d34d9728c9d137cc897a965c1cf2d19ed93",
+      "map_id": "replication/syn50_rep20261201_uniform_random_tier1_000_active36x29.npy",
+      "map_sha256": "1b10760c947e8f6723275f8ceab98f41525197bb63d138c258d2907303b08771",
+      "pattern": "uniform_random",
+      "tier": "tier_1"
+    },
+    {
+      "initial_pair_id": "20fd1fbced2a6b00d1960c1837df79777a75bd4b86512bf36c179876610d57de",
+      "map_id": "replication/syn50_rep20261201_uniform_random_tier2_000_active30x36.npy",
+      "map_sha256": "9f7835978caf47ad3970a7066683e0557576a5da3f0e75f5c5f5a9e099683c22",
+      "pattern": "uniform_random",
+      "tier": "tier_2"
+    },
+    {
+      "initial_pair_id": "b09af8dc1eca84b5499a8c8c8cf4f85493cab6502ea2a1fd493d68219cc35e0c",
+      "map_id": "replication/syn50_rep20261201_uniform_random_tier3_000_active46x46.npy",
+      "map_sha256": "fd2013a094fe0b3e97e48a45a7e36f4466e14605ab59f3159ba2f2e0f3ebdfad",
+      "pattern": "uniform_random",
+      "tier": "tier_3"
+    },
+    {
+      "initial_pair_id": "14b905fdfebb9d8d3693615fc0ccc66043e4fed961f6b615559a6b4e4d84e28f",
+      "map_id": "replication/syn50_rep20261201_uniform_random_tier4_000_active43x46.npy",
+      "map_sha256": "6e8a652cd02f599ee5c938eb5e0a5a5ea300a9fa050d924d7ca289c6f45e124f",
+      "pattern": "uniform_random",
+      "tier": "tier_4"
+    },
+    {
+      "initial_pair_id": "1b51abb7b0c8277082a80a1d9c337468b70b2f3bec4db0d3fda5ecd0e1b9aa10",
+      "map_id": "replication/syn50_rep20261201_uniform_random_tier5_000_active29x33.npy",
+      "map_sha256": "2ef228cd9f46f326263ec5a86a6caaf7821d438bbb42fdc67d26e8f60016d5fd",
+      "pattern": "uniform_random",
+      "tier": "tier_5"
+    }
+  ],
+  "package_id": "a626f668d3675a53f7dece2e9f76ede52c8aacdd182ab47b07e6be9d1af7c394",
+  "protocol_addendum_4_supplement2_sha256": "20b595846c68f42c30c3b4ff6e1bd33f583ef8b2cb22fb34528dc16fa1c850e4",
+  "repetitions": 3,
+  "version": "abc_planning_time_cpu_v1_2_20261202"
+}

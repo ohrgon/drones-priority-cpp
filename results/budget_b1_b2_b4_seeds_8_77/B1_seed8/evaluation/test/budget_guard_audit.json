@@ -1,0 +1,65 @@
+{
+  "assigned_B": 1,
+  "changes": [
+    {
+      "after": "np.zeros(2, np.int64)",
+      "before": "np.zeros(7, np.int64)",
+      "count": 1
+    },
+    {
+      "after": "require(getattr(self.config, 'detour_budget_max', None) == 1, 'Assigned B must remain 1.')",
+      "before": "require(getattr(self.config, 'detour_budget_max', None) == 6, 'B must remain 6.')",
+      "count": 1
+    },
+    {
+      "after": "require(observed_budget(obs, 1) == 1, 'B1 reset did not expose its full budget.')",
+      "before": "require(observed_budget(obs, 6) == 6, 'B6 reset did not expose a full budget.')",
+      "count": 1
+    },
+    {
+      "after": "observed_budget(pre_obs, 1)",
+      "before": "observed_budget(pre_obs, 6)",
+      "count": 1
+    },
+    {
+      "after": "1 if dn else budget_before if is_strict else budget_before - 1",
+      "before": "6 if dn else budget_before if is_strict else budget_before - 1",
+      "count": 1
+    },
+    {
+      "after": "observed_budget(self.observation(), 1)",
+      "before": "observed_budget(self.observation(), 6)",
+      "count": 2
+    },
+    {
+      "after": "explicit zero-scalar validation when bmax == 0; original multiplication otherwise",
+      "before": "b = float(a[0]) * bmax",
+      "count": 1
+    }
+  ],
+  "function_identity_preserved": true,
+  "guard_helper": "require",
+  "methods": {
+    "observed_budget": {
+      "original_ast_sha256": "b2d1577ae6f4fe17ef2559fa55f404ded11cb9961c6aa334e29f193269c20355",
+      "patched_ast_sha256": "d016a0835e07c03e22db1846a23cf5b9084b60017fad5bbbcf742d072bba6f95"
+    },
+    "reset": {
+      "original_ast_sha256": "82236215c385eaacbb95445c5710902d334730912fda5e665585023334d5b766",
+      "patched_ast_sha256": "22808ea97799c411419dfb7b4137be12bd092694d1b405ee110e80e268eef913"
+    },
+    "step": {
+      "original_ast_sha256": "7ae35015c0587c44b110b37e096e5a52b90920790b5453cd153e98a89909e2d4",
+      "patched_ast_sha256": "9ead9e6dd4aee4f1072a2423e82cb515472d457958d8abed6259bedcc5a3142e"
+    }
+  },
+  "native_source_file": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_B124_MATCHED_40M_seed8_77_gpu23_v1/B1_seed8/source_snapshot/c3nt_cost_sweep_generated_core.py",
+  "native_source_sha256": "807817035c9d5c3da4c36caf2b56a52128f68f7eb50b2787873ac0215a4960b0",
+  "original_expected_B": 6,
+  "original_super_closure_preserved": true,
+  "parameterized_budget_sites": 7,
+  "patch_version": "b124_native_complete_budget_audit_v3_20261002",
+  "scope": "reset/step budget audits, B+1 histogram, zero-budget helper; native masks/reward/physics unchanged",
+  "snapshot_file_modified": false,
+  "zero_budget_scalar_guard": true
+}

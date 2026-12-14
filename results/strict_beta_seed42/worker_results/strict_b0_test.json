@@ -1,0 +1,141 @@
+{
+  "state": "completed",
+  "job": "strict_b0_test",
+  "finished_at": "2026-11-29T06:16:20.535710+00:00",
+  "result": {
+    "state": "completed",
+    "identity": "6cee4dafe7146dda1db7208bda66e0825dc0f7fddf1b8920589649680efad049",
+    "model_id": "strict_b0",
+    "beta": 0.0,
+    "split": "test",
+    "scope": "full_split",
+    "n_maps": 1220,
+    "checkpoint": {
+      "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_STRICT_BETAS_50M_v2_seed42/strict_b0/runs/ppo_progress_COST11_FULL_b0_seed42_to50M_v2/checkpoints/step_40001536.zip",
+      "sha256": "42f3afc80f61686f60706ec80923fcfaa0a3c1e292323438893078a875bb897d",
+      "num_timesteps": 40001536,
+      "seed": 42,
+      "strict50m_source_sha256": "c856a2164649ed0f48805c33adfb216b66e5ae477733326d192edd6ed3ab3d02",
+      "inspected_scalars": {
+        "num_timesteps": 40001536,
+        "seed": 42,
+        "n_envs": 8,
+        "n_steps": 1024,
+        "batch_size": 2048,
+        "n_epochs": 4,
+        "gamma": 1.0,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0005,
+        "vf_coef": 0.5,
+        "max_grad_norm": 0.5,
+        "target_kl": 0.02,
+        "_total_timesteps": 50000000,
+        "_n_updates": 19532,
+        "learning_rate": 5e-05,
+        "_num_timesteps_at_start": 5005312,
+        "_current_progress_remaining": 0.19996928000000003
+      },
+      "inspected_as": "ordinary ZIP data JSON; no serialized field decoded"
+    },
+    "output_dir": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_BETA_CPU_40M_seed42_v1/strict_b0/test",
+    "complete_json": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_BETA_CPU_40M_seed42_v1/strict_b0/test/complete.json",
+    "raw_per_map_csv": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_BETA_CPU_40M_seed42_v1/strict_b0/test/raw_per_map.csv",
+    "summary": {
+      "model_id": "strict_b0",
+      "beta": 0.0,
+      "train_seed": 42,
+      "split": "test",
+      "stage": "Raw",
+      "checkpoint": {
+        "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_STRICT_BETAS_50M_v2_seed42/strict_b0/runs/ppo_progress_COST11_FULL_b0_seed42_to50M_v2/checkpoints/step_40001536.zip",
+        "sha256": "42f3afc80f61686f60706ec80923fcfaa0a3c1e292323438893078a875bb897d",
+        "num_timesteps": 40001536,
+        "seed": 42,
+        "strict50m_source_sha256": "c856a2164649ed0f48805c33adfb216b66e5ae477733326d192edd6ed3ab3d02",
+        "inspected_scalars": {
+          "num_timesteps": 40001536,
+          "seed": 42,
+          "n_envs": 8,
+          "n_steps": 1024,
+          "batch_size": 2048,
+          "n_epochs": 4,
+          "gamma": 1.0,
+          "gae_lambda": 0.95,
+          "ent_coef": 0.0005,
+          "vf_coef": 0.5,
+          "max_grad_norm": 0.5,
+          "target_kl": 0.02,
+          "_total_timesteps": 50000000,
+          "_n_updates": 19532,
+          "learning_rate": 5e-05,
+          "_num_timesteps_at_start": 5005312,
+          "_current_progress_remaining": 0.19996928000000003
+        },
+        "inspected_as": "ordinary ZIP data JSON; no serialized field decoded"
+      },
+      "groups": [
+        {
+          "source": "all",
+          "n_maps": 1220,
+          "n_success": 1220,
+          "success_pct": 100.0,
+          "time_mean_population": "own_successful_maps",
+          "time_mean_n": 1220,
+          "raw_T_s": 1695.6905443401697,
+          "raw_Lw_s": 759.8241509257664,
+          "coverage_pct_all": 100.0,
+          "mean_fixed_cap_weighted_first_visit_latency_sec": 759.8241509257664,
+          "mean_fixed_cap_completion_score_sec": 1695.6905443401697,
+          "mean_elapsed_prefix_time_sec_all": 1695.6905443401697,
+          "invalid_action_count_all": 0
+        },
+        {
+          "source": "osm",
+          "n_maps": 500,
+          "n_success": 500,
+          "success_pct": 100.0,
+          "time_mean_population": "own_successful_maps",
+          "time_mean_n": 500,
+          "raw_T_s": 1965.6376348563347,
+          "raw_Lw_s": 890.9508473657046,
+          "coverage_pct_all": 100.0,
+          "mean_fixed_cap_weighted_first_visit_latency_sec": 890.9508473657046,
+          "mean_fixed_cap_completion_score_sec": 1965.6376348563347,
+          "mean_elapsed_prefix_time_sec_all": 1965.6376348563347,
+          "invalid_action_count_all": 0
+        },
+        {
+          "source": "synthetic",
+          "n_maps": 720,
+          "n_success": 720,
+          "success_pct": 100.0,
+          "time_mean_population": "own_successful_maps",
+          "time_mean_n": 720,
+          "raw_T_s": 1508.2272870372772,
+          "raw_Lw_s": 668.7639450646982,
+          "coverage_pct_all": 100.0,
+          "mean_fixed_cap_weighted_first_visit_latency_sec": 668.7639450646982,
+          "mean_fixed_cap_completion_score_sec": 1508.2272870372772,
+          "mean_elapsed_prefix_time_sec_all": 1508.2272870372772,
+          "invalid_action_count_all": 0
+        }
+      ],
+      "note": "Complete-path T/Lw are conditional on this model completing the map. All-map fixed-cap scores retain failures. Validation180 and Test1220 are separate. These are existing seed42 beta models with recorded historical training lineage.",
+      "scope": "full_split",
+      "full_split_evaluation": true
+    },
+    "files": {
+      "identity.json": "2a59ba51c7fd926f257252d9434861610075b2c089835f5424a950de41d7804c",
+      "raw_per_map.csv": "0cf4380f6ac09a21f1083c4373694d82887bb2e20643fc93ae365547dd60fa71",
+      "raw_per_map.json": "c20c9f3e070d32b7d44d9bebe4da8fe10d62e5c4f594605275d7e4ac06f75a6e",
+      "summary.json": "50cc9421644151faac3b89a833b6bb233e43fda2567a665035f98a318cbeb262",
+      "summary.csv": "bdc5d45068fd588877fb8235c0fd7ff0f11c4b6d89cc86f6d27b897617d6a54a"
+    },
+    "optimizer_updates": 0,
+    "refinement_applied": false,
+    "device": "cpu",
+    "cache_origins": {
+      "registered_exact40m_raw_inferred": 1220
+    }
+  }
+}

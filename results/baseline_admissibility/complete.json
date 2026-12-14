@@ -1,0 +1,13 @@
+{
+  "budgets": [
+    0,
+    1,
+    2,
+    4,
+    6
+  ],
+  "bundle": "UPLOAD_BCD_WLG_MASK_SPACE_AUDIT_v1.zip",
+  "n_mapwise_rows": 4880,
+  "status": "COMPLETE",
+  "version": "baseline_mask_space_audit_v1_20261012"
+}

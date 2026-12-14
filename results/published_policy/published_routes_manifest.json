@@ -1,0 +1,10 @@
+{
+  "action_convention": "0 U, 1 R, 2 D, 3 L",
+  "at": "2026-12-04T01:20:10.752430+00:00",
+  "model_sha256": "ef88d12484fa6aca5841d1ec8b5f9f0df084552c3a9f8033f6d6889063400030",
+  "path": "published_routes.csv.gz",
+  "raw_primary": true,
+  "rows": 4600,
+  "selection_portfolio_member": false,
+  "sha256": "c7a42dc84b052898fcf7ddf52fb25edcadffef82a74ec5367531b7c17145fa96"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "family": "strict",
+    "seed": 42,
+    "relative_path": "chapter4_COST11_STRICT_BETAS_50M_v2_seed42/strict_b05/runs/ppo_progress_COST11_FULL_b0.5_seed42_to50M_v2/checkpoints/step_40001536.zip",
+    "sha256": "d4e1e43687dd2bb266116a31a1542ba7ce014dab454ed40d3b24388e58f1f32a",
+    "step": 40001536
+  },
+  {
+    "family": "relaxed",
+    "seed": 42,
+    "relative_path": "chapter4_COST11_B6_beta05_EXISTING20M_to40M_CP5M_VAL1M_seed42/B6/continue_existing20M_to40M/runs/ppo_COST11_FULL_B6_beta05_seed42_existing20M_to40M/checkpoints/step_40001536.zip",
+    "sha256": "eea33db123316cb34f6be101135c1d0101614660bce6b9ae66a0091bc1cdde6d",
+    "step": 40001536
+  },
+  {
+    "family": "strict",
+    "seed": 8,
+    "relative_path": "chapter4_MAIN_COST11_40M_seed8_77/strict_seed8/stages/stage40M/runs/ppo_strict_C3NT_COST11_FULL_H5_b0.5_seed8__continue_to_40000000/last_model.zip",
+    "sha256": "6e2c3756a11ad10f0452b67a267cd8bbea917ccbcf7328f0628be74d0076b8be",
+    "step": 40001536
+  },
+  {
+    "family": "strict",
+    "seed": 77,
+    "relative_path": "chapter4_MAIN_COST11_40M_seed8_77/strict_seed77/stages/stage40M/runs/ppo_strict_C3NT_COST11_FULL_H5_b0.5_seed77__continue_to_40000000/last_model.zip",
+    "sha256": "c776757b2e8ffa2cd751f4e2d7d4f4e42127919664c24439039038fee5653d31",
+    "step": 40001536
+  },
+  {
+    "family": "relaxed",
+    "seed": 8,
+    "relative_path": "chapter4_MAIN_COST11_40M_seed8_77/relaxed_seed8/stages/stage40M/runs/ppo_relaxed_C3NT_COST11_FULL_H5_b0.5_seed8__continue_to_40000000/last_model.zip",
+    "sha256": "2f66f9cdf322595e43ccdb3798ad63d06bdb742c82cdd86faec72641958b1434",
+    "step": 40001536
+  },
+  {
+    "family": "relaxed",
+    "seed": 77,
+    "relative_path": "chapter4_MAIN_COST11_40M_seed8_77/relaxed_seed77/stages/stage40M/runs/ppo_relaxed_C3NT_COST11_FULL_H5_b0.5_seed77__continue_to_40000000/last_model.zip",
+    "sha256": "10c9fca33fd653c6bf35d46f3ad433feb530d2a28fe8aca54227701364c34693",
+    "step": 40001536
+  }
+]

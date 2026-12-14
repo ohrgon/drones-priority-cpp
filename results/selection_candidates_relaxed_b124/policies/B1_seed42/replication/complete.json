@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-02T19:32:21.003139+00:00",
+  "checkpoint": {
+    "nominal_m": 40,
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_B124_beta05_40M_CP5M_VAL1M_nativefix_seed42/B1/continue_20_40M/runs/ppo_COST11_FULL_B1_beta05_seed42_to40M/checkpoints/step_40001536.zip",
+    "sha256": "18b031a1808ec821c5eb2cc457cd927904976e933957753fb7dbee5b2f9d104b"
+  },
+  "files": {
+    "identity.json": "3c452bdf3d2bc6268cab3a1fd0d1ff6c7a1649087d7473f07ac0e7ccb6f4bf11",
+    "raw_per_map.csv": "f87c44c91dd2e84a696e67d2cc2b212b07f3df5370fa4e48d751e676463f673c",
+    "refined_per_map.csv": "2fa7cd9d3c0bd76c25fd931bf7637d3e3c20d4edbe0c29933ea6a9a838fee321",
+    "refinement_audit_per_map.csv": "c07ff12cf447a961d38e884a1f2271548ef00a012e45c7b7bf24f3db542480c0",
+    "summary.json": "76fbdec01f889fdb07d68d189f3624d267539fbe06be195c32437abe26059283"
+  },
+  "identity": "dad43f05683e8cfda229951e403bc3298355a988df48bb75a5664a9542a3394b",
+  "maps": 900,
+  "policy": "B1_seed42",
+  "split": "replication",
+  "state": "completed"
+}

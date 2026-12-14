@@ -1,0 +1,75 @@
+{
+  "evidence": "validated_model_gate_policy_dataset_map_hash_chain",
+  "policies": {
+    "B1_seed42": {
+      "checkpoint_sha256": "18b031a1808ec821c5eb2cc457cd927904976e933957753fb7dbee5b2f9d104b",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B1_seed77": {
+      "checkpoint_sha256": "526175323ea8f38b0331c857df191d7748d943c4d722f0d17f12b029bc9ea534",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B1_seed8": {
+      "checkpoint_sha256": "7dd8907b86e0102835d6ce82fbe352cdc49cd0429b8e23f6b03925b5d2e23441",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B2_seed42": {
+      "checkpoint_sha256": "9c415b2f95c13aa28eb73d0833c224a2ef2a7c78cd78b01e33588b8f5419a56f",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B2_seed77": {
+      "checkpoint_sha256": "57c2503a28a831b3345ad96427bf449e1b9074d303c24f8d657461d88d781981",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B2_seed8": {
+      "checkpoint_sha256": "1e7f2bb319d381712e1374b6aa3caa740544c213cb7d35d8775a1879ecabbc68",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B4_seed42": {
+      "checkpoint_sha256": "49fd1387fad1b3e2653b21491ffecb75bb56bd11bd9d356fe1cfddd0f4e963cb",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B4_seed77": {
+      "checkpoint_sha256": "9df27f2959c8efde45c9b6e89b32a6f0034db9f30825be99131b46545c84a254",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "B4_seed8": {
+      "checkpoint_sha256": "593797ce83b641dc7069e8c12de444aff91bdc25cfc1e4aee3d769f588328daf",
+      "identity_gate": "passed",
+      "new900_complete": 900,
+      "state": "completed",
+      "validation_complete": 180
+    },
+    "strict_seed42": {
+      "checkpoint_sha256": "d4e1e43687dd2bb266116a31a1542ba7ce014dab454ed40d3b24388e58f1f32a",
+      "identity_gate": "passed",
+      "new900_complete": 0,
+      "state": "completed",
+      "validation_complete": 180
+    }
+  }
+}

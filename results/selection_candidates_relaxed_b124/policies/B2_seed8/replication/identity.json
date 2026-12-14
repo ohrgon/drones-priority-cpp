@@ -1,0 +1,11 @@
+{
+  "binding_sha256": "761c1bbc73da415d48b208a833623e600aaecd7d725ab6ad9cb33f733728a177",
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_B124_MATCHED_40M_seed8_77_gpu23_v1/B2_seed8/stages/stage40M/runs/ppo_relaxedB2_COST11_MATCHED_FULL_H5_b0.5_seed8__continue_to_40000000/last_model.zip",
+    "sha256": "1e7f2bb319d381712e1374b6aa3caa740544c213cb7d35d8775a1879ecabbc68"
+  },
+  "manifest_sha256": "cc2143c85373300a40e9a426d038e74aeeb5d60c480fa81eec7761e7caefebfa",
+  "plan": "11c1e86f27691f3461094a0842ffcbb23c4735dde499aa25b5fbd7ec6d431409",
+  "sha256": "d3eed9807584629aa76381a24a8bf9d9fd8fce7bd7f8e3f7dc734963eeb5a0ba"
+}

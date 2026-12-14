@@ -1,0 +1,9 @@
+{
+  "at": "2026-12-01T16:31:23.039413+00:00",
+  "csv_sha256": "9be1691d2f98a8b44e9d6be5b4535d2693cd992d72cf216313e5393c305e02a6",
+  "identity": "3fc15ab62ee7f2964db0c9fcbcbcc008c15b10a0c3658cec2747684f54dd49d8",
+  "maps": 4,
+  "phase": "gate_rules",
+  "rows": 56,
+  "state": "completed"
+}

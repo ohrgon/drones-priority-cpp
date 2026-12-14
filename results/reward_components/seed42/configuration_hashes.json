@@ -1,0 +1,126 @@
+[
+  {
+    "job_id": "NTERM_seed8",
+    "spec_sha256": "5048848500f49806ab06502a8a9525e5e9fc01af3b557b9ed350bd3991088207",
+    "first5M_settings_sha256": "4c9a32dc7f76f3ac5d21fdae5dbc3f045bd647c8a16c0a3bf7ce7ef317307388",
+    "stage_targets": [
+      5000000,
+      20000000,
+      40000000
+    ],
+    "actual_steps": [
+      5005312,
+      20004864,
+      40001536
+    ],
+    "epoch_counters": [
+      2444,
+      9768,
+      19532
+    ],
+    "runtime_hashes": {
+      "cost11_ablation_generated_core.py": "d4a453a64806322d15b9cde0204d8d1f481fb426c71050dd0c354a9018c7bd91",
+      "core_ch4.py": "4874b3553e87f592e1c7e25c2e35ec78a216d4a7830a5f57029f725c5ef0d3ca",
+      "full_v2_utils.py": "8a4aa1ea1adeeaac473bc38966eb9983f1826caf5d04b0cd955ffd253bbd903a",
+      "cost11_ablation_generated_logging.py": "1702fd9718fda5f1741fd9ecf253cdef82483444a025964cced7074b2411a0d3",
+      "coverage_core.py": "866d939c45fc51e6b9471582418017c5fe6f23b144aec76f9bfd4f331fde1c9d",
+      "resume_ch4.py": "c9fa408f610d50cfe1e6486cd4b503e1e5df7e0d931ed3696deac3b04ffec0c3",
+      "trainers_ch4_cost11_reward_horizon.py": "a3dbd577259d68b0c6f99e0aaa46b7bd1ae489f4c789dcc6b31ab6d9563d5235",
+      "nrg1_c3nt_cost5_features.py": "57c8aca1afd9b530f01687e5ba4c34602be7f04d34e759468a3dbf9eba57598b",
+      "core_ch4_bounded_b6.py": "da866974297f7187063a267ce3b6332072d38e68700a4e9d44c7e4ed51ec912d"
+    }
+  },
+  {
+    "job_id": "NTERM_seed77",
+    "spec_sha256": "c02ba6286bc17e949268029d4dca5078711bfccb1f0345f8d8520d9e8014c467",
+    "first5M_settings_sha256": "4c9a32dc7f76f3ac5d21fdae5dbc3f045bd647c8a16c0a3bf7ce7ef317307388",
+    "stage_targets": [
+      5000000,
+      20000000,
+      40000000
+    ],
+    "actual_steps": [
+      5005312,
+      20004864,
+      40001536
+    ],
+    "epoch_counters": [
+      2444,
+      9768,
+      19532
+    ],
+    "runtime_hashes": {
+      "cost11_ablation_generated_core.py": "d4a453a64806322d15b9cde0204d8d1f481fb426c71050dd0c354a9018c7bd91",
+      "core_ch4.py": "4874b3553e87f592e1c7e25c2e35ec78a216d4a7830a5f57029f725c5ef0d3ca",
+      "full_v2_utils.py": "8a4aa1ea1adeeaac473bc38966eb9983f1826caf5d04b0cd955ffd253bbd903a",
+      "cost11_ablation_generated_logging.py": "1702fd9718fda5f1741fd9ecf253cdef82483444a025964cced7074b2411a0d3",
+      "coverage_core.py": "866d939c45fc51e6b9471582418017c5fe6f23b144aec76f9bfd4f331fde1c9d",
+      "resume_ch4.py": "c9fa408f610d50cfe1e6486cd4b503e1e5df7e0d931ed3696deac3b04ffec0c3",
+      "trainers_ch4_cost11_reward_horizon.py": "a3dbd577259d68b0c6f99e0aaa46b7bd1ae489f4c789dcc6b31ab6d9563d5235",
+      "nrg1_c3nt_cost5_features.py": "57c8aca1afd9b530f01687e5ba4c34602be7f04d34e759468a3dbf9eba57598b",
+      "core_ch4_bounded_b6.py": "da866974297f7187063a267ce3b6332072d38e68700a4e9d44c7e4ed51ec912d"
+    }
+  },
+  {
+    "job_id": "NCOV_seed8",
+    "spec_sha256": "e4d4b2055b53d7b29cc3de5e537c0e53b1bd5ff115ce8215bdd6e4e2f10ffc2c",
+    "first5M_settings_sha256": "bf5a15f6c043e013d6b36474707bc1ba0575efc615ff59a034eb7401f3768f4b",
+    "stage_targets": [
+      5000000,
+      20000000,
+      40000000
+    ],
+    "actual_steps": [
+      5005312,
+      20004864,
+      40001536
+    ],
+    "epoch_counters": [
+      2444,
+      9768,
+      19532
+    ],
+    "runtime_hashes": {
+      "cost11_ablation_generated_core.py": "7ac5e4435ac310e8820d405e0d31d5867f75c1d7d40a0afd7194b841a62da1d7",
+      "core_ch4.py": "4874b3553e87f592e1c7e25c2e35ec78a216d4a7830a5f57029f725c5ef0d3ca",
+      "full_v2_utils.py": "8a4aa1ea1adeeaac473bc38966eb9983f1826caf5d04b0cd955ffd253bbd903a",
+      "cost11_ablation_generated_logging.py": "3dbe2689470f2200f03bef75d8b55f939179351e8530d585f848f75db63b4eaf",
+      "coverage_core.py": "866d939c45fc51e6b9471582418017c5fe6f23b144aec76f9bfd4f331fde1c9d",
+      "resume_ch4.py": "c9fa408f610d50cfe1e6486cd4b503e1e5df7e0d931ed3696deac3b04ffec0c3",
+      "trainers_ch4_cost11_reward_horizon.py": "a3dbd577259d68b0c6f99e0aaa46b7bd1ae489f4c789dcc6b31ab6d9563d5235",
+      "nrg1_c3nt_cost5_features.py": "57c8aca1afd9b530f01687e5ba4c34602be7f04d34e759468a3dbf9eba57598b",
+      "core_ch4_bounded_b6.py": "da866974297f7187063a267ce3b6332072d38e68700a4e9d44c7e4ed51ec912d"
+    }
+  },
+  {
+    "job_id": "NCOV_seed77",
+    "spec_sha256": "342116fd77cfd3e83848943ae0245156e7aa8edd475d43c3bcd68bbc20e47263",
+    "first5M_settings_sha256": "bf5a15f6c043e013d6b36474707bc1ba0575efc615ff59a034eb7401f3768f4b",
+    "stage_targets": [
+      5000000,
+      20000000,
+      40000000
+    ],
+    "actual_steps": [
+      5005312,
+      20004864,
+      40001536
+    ],
+    "epoch_counters": [
+      2444,
+      9768,
+      19532
+    ],
+    "runtime_hashes": {
+      "cost11_ablation_generated_core.py": "7ac5e4435ac310e8820d405e0d31d5867f75c1d7d40a0afd7194b841a62da1d7",
+      "core_ch4.py": "4874b3553e87f592e1c7e25c2e35ec78a216d4a7830a5f57029f725c5ef0d3ca",
+      "full_v2_utils.py": "8a4aa1ea1adeeaac473bc38966eb9983f1826caf5d04b0cd955ffd253bbd903a",
+      "cost11_ablation_generated_logging.py": "3dbe2689470f2200f03bef75d8b55f939179351e8530d585f848f75db63b4eaf",
+      "coverage_core.py": "866d939c45fc51e6b9471582418017c5fe6f23b144aec76f9bfd4f331fde1c9d",
+      "resume_ch4.py": "c9fa408f610d50cfe1e6486cd4b503e1e5df7e0d931ed3696deac3b04ffec0c3",
+      "trainers_ch4_cost11_reward_horizon.py": "a3dbd577259d68b0c6f99e0aaa46b7bd1ae489f4c789dcc6b31ab6d9563d5235",
+      "nrg1_c3nt_cost5_features.py": "57c8aca1afd9b530f01687e5ba4c34602be7f04d34e759468a3dbf9eba57598b",
+      "core_ch4_bounded_b6.py": "da866974297f7187063a267ce3b6332072d38e68700a4e9d44c7e4ed51ec912d"
+    }
+  }
+]

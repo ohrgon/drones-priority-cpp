@@ -1,0 +1,34 @@
+{
+  "at": "2026-12-03T01:32:17.434345+00:00",
+  "binding_sha256": "f7bf2d436c43ab3267912177f40372c554eee36df99c7b146756cea47c945ce9",
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_B124_MATCHED_40M_seed8_77_gpu23_v1/B1_seed77/stages/stage40M/runs/ppo_relaxedB1_COST11_MATCHED_FULL_H5_b0.5_seed77__continue_to_40000000/last_model.zip",
+    "sha256": "526175323ea8f38b0331c857df191d7748d943c4d722f0d17f12b029bc9ea534"
+  },
+  "checkpoint_sha256": "526175323ea8f38b0331c857df191d7748d943c4d722f0d17f12b029bc9ea534",
+  "datasets": [
+    {
+      "receipt": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_SELECTION_RELAXED_B124_CPU_v1/policies/B1_seed77/validation/complete.json",
+      "sha256": "9fa53104a57bf2c1b3271d3870cb0a406b003994f824e7bb8a3aec123e866126",
+      "split": "validation"
+    },
+    {
+      "receipt": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_SELECTION_RELAXED_B124_CPU_v1/policies/B1_seed77/replication/complete.json",
+      "sha256": "c514d89ef1ecbb2c6b4c6ea431bddd392352fe7edf61449396a47131a0bdb93b",
+      "split": "replication"
+    }
+  ],
+  "device": "cpu",
+  "identity_gate": "passed",
+  "maps": 1080,
+  "new900_complete": 900,
+  "optimizer_updates": 0,
+  "plan": "11c1e86f27691f3461094a0842ffcbb23c4735dde499aa25b5fbd7ec6d431409",
+  "policy": "B1_seed77",
+  "reference_gate_sha256": "0991f3820c11e5139c51f633cb3a636e9aac10508d1453018549ad3bbf03588a",
+  "route_index_sha256": "1c2ffdb851bfdbabd0a22a1e744bc4f6614c2f6007dd595fdb8a70f243b8b32c",
+  "state": "completed",
+  "torch_threads": 1,
+  "validation_complete": 180
+}

@@ -1,0 +1,20 @@
+{
+  "at": "2026-12-03T08:35:14.437098+00:00",
+  "checkpoint": {
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/exp_B124_MATCHED_40M_seed8_77_gpu23_v1/B2_seed8/stages/stage40M/runs/ppo_relaxedB2_COST11_MATCHED_FULL_H5_b0.5_seed8__continue_to_40000000/last_model.zip",
+    "sha256": "1e7f2bb319d381712e1374b6aa3caa740544c213cb7d35d8775a1879ecabbc68"
+  },
+  "files": {
+    "identity.json": "81f41dd1e94d496a53f6033f8896fbd388d98eeae2de2baf5d0827735208f679",
+    "raw_per_map.csv": "5f14c0c7531563b8702579dc8095a2a2a233a390b41c33d1827fdc25087fa525",
+    "refined_per_map.csv": "5aabbefbcfd9b0bd10ccc03f70468f16b53462c6346c9837f4ab295c47648075",
+    "refinement_audit_per_map.csv": "8bdadee74dd6b8b8f4cc70ae8d3fbb2e44cc90f50092b0edbcf2d8d820ababab",
+    "summary.json": "26da84be95e83feccd7d7cec04d7590d54ce3ef52b7d30acbc2162beb7b103b2"
+  },
+  "identity": "d3eed9807584629aa76381a24a8bf9d9fd8fce7bd7f8e3f7dc734963eeb5a0ba",
+  "maps": 900,
+  "policy": "B2_seed8",
+  "split": "replication",
+  "state": "completed"
+}

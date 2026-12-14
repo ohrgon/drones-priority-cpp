@@ -1,0 +1,12 @@
+{
+  "budgets_cpu_seconds": [
+    10,
+    60
+  ],
+  "completed_at": "2026-12-04T10:10:28.979518+00:00",
+  "initial_candidates": 18,
+  "maps": 900,
+  "search_clock": "time.process_time",
+  "state": "completed",
+  "trace_source_sha256": "b42501bdcd6f81a24b67a80f42f02ba5e3b8d4b4663c7acfbd43cccc3f8eb737"
+}

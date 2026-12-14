@@ -1,0 +1,8 @@
+{
+  "source": "<ANALYSIS_WORKSPACE>/selector_controls_cpu_v2/provenance/ppo_reference_all.csv",
+  "source_sha256": "cf0832afe731a78ab9ff35def16887c934ba9a63be640fbd26f2935587c37513",
+  "selection": "Relaxed/Raw/test",
+  "rows": 3660,
+  "final_checkpoints_match_audit": true,
+  "filtered_sha256": "3c8918b1219c5c1005a063d598fdc6a9052e697fd6080aff9da728a3bee76be8"
+}

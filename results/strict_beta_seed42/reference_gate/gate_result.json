@@ -1,0 +1,22 @@
+{
+  "state": "passed",
+  "checked_at": "2026-11-29T05:11:15.005270+00:00",
+  "maps": 8,
+  "absolute_tolerance": 2e-06,
+  "relative_tolerance": 1e-10,
+  "max_absolute_errors": {
+    "start_r": 0.0,
+    "start_c": 0.0,
+    "start_heading": 0.0,
+    "steps": 0.0,
+    "turn_count": 0.0,
+    "mission_time_sec": 0.0,
+    "priority_weighted_first_visit_latency_sec": 0.0,
+    "coverage_pct": 0.0,
+    "covered_priority_ratio": 0.0,
+    "invalid_action_count": 0.0
+  },
+  "checkpoint_sha256": "d4e1e43687dd2bb266116a31a1542ba7ce014dab454ed40d3b24388e58f1f32a",
+  "raw_per_map_sha256": "239de669266cc192fca5de8fca7dc15628cd2cc7ffb80faa7cfe456f51cd3136",
+  "scope": "Fixed baseline replay only; not a beta endpoint result or model selection."
+}

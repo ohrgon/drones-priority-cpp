@@ -1,0 +1,53 @@
+{
+  "beta": 1.0,
+  "checkpoint": {
+    "inspected_as": "ordinary ZIP data JSON; no serialized field decoded",
+    "inspected_scalars": {
+      "_current_progress_remaining": 0.19996928000000003,
+      "_n_updates": 19532,
+      "_num_timesteps_at_start": 5005312,
+      "_total_timesteps": 50000000,
+      "batch_size": 2048,
+      "ent_coef": 0.0005,
+      "gae_lambda": 0.95,
+      "gamma": 1.0,
+      "learning_rate": 5e-05,
+      "max_grad_norm": 0.5,
+      "n_envs": 8,
+      "n_epochs": 4,
+      "n_steps": 1024,
+      "num_timesteps": 40001536,
+      "seed": 42,
+      "target_kl": 0.02,
+      "vf_coef": 0.5
+    },
+    "num_timesteps": 40001536,
+    "path": "<ORIGINAL_WORKSPACE>/uav_chapter4_suite_v2/chapter4_COST11_STRICT_BETAS_50M_v2_seed42/strict_b1/runs/ppo_progress_COST11_FULL_b1_seed42_to50M_v2/checkpoints/step_40001536.zip",
+    "seed": 42,
+    "sha256": "685b018013e4cf7f6b90e5e1c2222e226220ee417b6d7a817e32f066b1ae3d75",
+    "strict50m_source_sha256": "768b48918d458636bbd8d6112cb098f4d31f613bb9290e05a1b7689447297a5e"
+  },
+  "cuda_visible_devices": "",
+  "device": "cpu",
+  "historical_full_manifest_sha256": "6c3853577b5a8b96178e89caa81311091b6aa17c37f6cb11dfdeb4f24a77e68a",
+  "manifest_sha256": "040dfa05b2f258ff8784b4080bc7ad1a11d48ffa8650419deb8734ec650acb7f",
+  "model_id": "strict_b1",
+  "optimizer_updates": 0,
+  "refinement_applied": false,
+  "selected_maps": 1220,
+  "software": {
+    "gymnasium": "1.1.1",
+    "numpy": "2.2.6",
+    "sb3-contrib": "2.7.0",
+    "stable-baselines3": "2.7.0",
+    "torch": "2.7.1"
+  },
+  "source_counts": {
+    "osm": 500,
+    "synthetic": 720
+  },
+  "split": "test",
+  "state": "verified",
+  "torch_threads": 4,
+  "training_arrays_opened": 0
+}

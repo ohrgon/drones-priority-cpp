@@ -37,7 +37,7 @@
     "sb3-contrib": "2.7.0"
   },
   "elapsed_batch_wall_sec": 64429.349836,
-  "table24": [
+  "pooled": [
     {
       "domain": "synthetic",
       "method": "strict",

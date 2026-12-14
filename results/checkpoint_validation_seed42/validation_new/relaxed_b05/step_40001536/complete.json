@@ -1,0 +1,10 @@
+{
+  "checkpoint_sha256": "eea33db123316cb34f6be101135c1d0101614660bce6b9ae66a0091bc1cdde6d",
+  "files": {
+    "identity.json": "a5aa6573057669ad4d7a4e15d752f224d1f7aef8badebd9e388f6489ea07778e",
+    "per_map.csv": "2483ba749f54be7f47b38d816cb848558a8e358106c58cc230c49113b8003fea",
+    "summary.json": "0a26e368b314428a385a4f45b39363966d31f851cdc549c04744e9f00cb46a00"
+  },
+  "identity": "6e2b4763d56c26616f13a23e398696ec702228f90e85c8bdb08b09b359a87f72",
+  "n_maps": 180
+}

@@ -1,0 +1,13 @@
+﻿dataset,subset,tier,seed,n_maps,n_jointly_smaller,relaxed_success_count
+independent_synthetic900,all_maps,tier_4,8,30,3,30
+independent_synthetic900,all_maps,tier_4,42,30,10,30
+independent_synthetic900,all_maps,tier_4,77,30,5,30
+independent_synthetic900,all_maps,tier_5,8,30,13,30
+independent_synthetic900,all_maps,tier_5,42,30,17,30
+independent_synthetic900,all_maps,tier_5,77,30,13,30
+independent_synthetic900,common_success_original_four_families_all_three_seeds,tier_4,8,30,3,30
+independent_synthetic900,common_success_original_four_families_all_three_seeds,tier_4,42,30,10,30
+independent_synthetic900,common_success_original_four_families_all_three_seeds,tier_4,77,30,5,30
+independent_synthetic900,common_success_original_four_families_all_three_seeds,tier_5,8,30,13,30
+independent_synthetic900,common_success_original_four_families_all_three_seeds,tier_5,42,30,17,30
+independent_synthetic900,common_success_original_four_families_all_three_seeds,tier_5,77,30,13,30
