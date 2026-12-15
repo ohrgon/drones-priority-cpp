@@ -1,9 +1,9 @@
 # Published policy of the earlier study on the maps of this study (Section 5.7 and Note S18)
 
 Results of the published policy of the authors' earlier study (reference [13] of the article), run
-with its published weights and without further training on the maps of this study. The values
-reported in Section 5.7 of the article and in Note S18 of the Supplementary Materials are recomputed
-from these files by `python scripts/published_policy.py`.
+with the checkpoint used in that study and without further training on the maps of this study. The
+values reported in Section 5.7 of the article and in Note S18 of the Supplementary Materials are
+recomputed from these files by `python scripts/published_policy.py`.
 
 ## Files
 
@@ -16,8 +16,8 @@ from these files by `python scripts/published_policy.py`.
 
 ## Procedure
 
-- The weights are those of the earlier study; no optimizer update was made (`optimizer_updates` = 0).
-  The SHA-256 of the weight file is in the column `model_sha256`
+- The checkpoint is the one used in the earlier study; no optimizer update was made
+  (`optimizer_updates` = 0). The SHA-256 of the checkpoint file is in the column `model_sha256`
   (`ef88d12484fa6aca5841d1ec8b5f9f0df084552c3a9f8033f6d6889063400030`).
 - The policy was run in the simulator of this study: the common initial condition (`start_r`,
   `start_c`, `start_heading`), the two-constant move-time model (`time_straight_sec`,
@@ -48,10 +48,9 @@ The values of Strict PPO and of the keep-heading rule used in the comparisons ar
 results of the three Strict models (`results/main_seeds_8_77/` and
 `src/refinement_relaxed_b6_40m/reference/`).
 
-The evaluation code is in `src/published_policy_evaluation/`. The weight file of the earlier study
-(its SHA-256 is in the column `model_sha256`) and its training and environment code are not part of
-this repository; regenerating the routes with the policy requires that weight file, which is
-available from the corresponding author on reasonable request. The runner in
-`src/published_policy_evaluation/` also depends on files that are left out of this repository; see
-“Scope and limitations” in the top-level `README.md`. The values reported in the article are
-recomputed from the stored results.
+The evaluation code is in `src/published_policy_evaluation/`. The checkpoint used in the earlier
+study (its SHA-256 is in the column `model_sha256`) and the training and environment code of that
+study are not part of this repository. Regenerating the routes requires this checkpoint, which is
+available from the corresponding author on reasonable request, and run-time files of the evaluation
+package that are also left out of this repository; see “Scope and limitations” in the top-level
+`README.md`. The values reported in the article are recomputed from the stored results.

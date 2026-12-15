@@ -861,7 +861,7 @@
   {
    "id": "Figure 1",
    "document": "Main article",
-   "caption": "Overview of planner and configuration selection (a–d), generation of the learned candidates (e,f), and UAV waypoint execution and evaluation (g–i). Panels (g–i) evaluate the execution of nine representative routes on two selected maps. The four flown planners were Strict PPO, Relaxed PPO, BCD, and WLG, and the Synthetic case also included the unrefined (Raw) Relaxed route. These routes were chosen for waypoint evaluation and not by the selection in (d): on the OSM-derived map, the selected route was a zigzag route, which was not flown (Section 5.4). UAV, unmanned aerial vehicle; BCD, boustrophedon cellular decomposition; WLG, weighted-latency greedy; PPO, proximal policy optimization; RMS, root mean square.",
+   "caption": "Overview of planner and configuration selection (a–d), generation of the learned candidates (e,f), and UAV waypoint execution and evaluation (g–i). Panels (g–i) evaluate the execution of nine routes selected for flight evaluation on two maps. The routes of Strict PPO, Relaxed PPO (detour budget B = 6), BCD, and WLG were flown on both maps, and the unrefined (Raw) Relaxed route was also flown on the Synthetic map. These routes were chosen independently of the selection in (d): on the OSM-derived map, the selection among all candidates, with the policies of training seed 42, chose a zigzag route at λ = 0.5, which was not flown (Section 5.4). UAV, unmanned aerial vehicle; BCD, boustrophedon cellular decomposition; WLG, weighted-latency greedy; PPO, proximal policy optimization; RMS, root mean square.",
    "kind": "drawing",
    "note": "Schematic overview; no computed values."
   },

@@ -155,16 +155,16 @@ In the stored routes, actions and headings are numbered 0 (row − 1), 1 (column
 | `route_export/` | Export of the stored routes of all candidates into `results/route_export/`. |
 | `reward_components_seeds_8_77/`, `mask_controls_three_seeds/`, `budget_b1_b2_b4_seeds_8_77/`, `strict_beta_evaluation/` | Training and evaluation queues of the reward-component runs, the mask controls, the B = 1, 2, 4 policies and the β evaluation. |
 | `strict_beta_sensitivity_40m/`, `kappa_sweep_5m/`, `budget_b1_b2_b4_40m/`, `relaxed_b6_resume_20m_to_40m/`, `mask_controls_40m/` | Seed-42 packages: Strict with β = 0 / 0.5 / 1.0; κ = 5 / 15 / 20 (and κ = 1 in `upstream/`) at 5M steps on the Validation set; Relaxed with B = 1, 2, 4; continuation of Relaxed B = 6 from 20M to 40M steps; No-mask and Boundary-only controls. |
-| `published_policy_evaluation/` | Evaluation of the published policy of the authors' earlier study on the maps of this study without further training (Section 5.7, Note S18): `run_published.py` with `published_runtime.py` (rollout under the Strict mask, connection refinement, comparison with reference values); `policy_math.py` and `original13/kjrs13_zero_shot.py` (observation and network of the earlier study in NumPy); `original13/sb3_safe.py` (reads the weight archive with a restricted unpickler; nothing from the archive is imported). The results are in `results/published_policy/`. |
+| `published_policy_evaluation/` | Evaluation of the published policy of the authors' earlier study on the maps of this study without further training (Section 5.7, Note S18): `run_published.py` with `published_runtime.py` (rollout under the Strict mask, connection refinement, comparison with reference values); `policy_math.py` and `original13/kjrs13_zero_shot.py` (observation and network of the earlier study in NumPy); `original13/sb3_safe.py` (reads the checkpoint archive with a restricted unpickler; nothing from the archive is imported). The results are in `results/published_policy/`. |
 | `cpu_timing/` | CPU planning-time benchmark behind Tables S35 and S8; the measured run is in `results/cpu_timing/`. |
 
 The packages are the code as it was executed on the original server. From the packages of
 `zigzag_local_search/` onward only the Python and shell sources are included; run notes, protocol
 records and embedded copies of other packages are left out, and `provenance/RENAME_MAP.md` lists the
 names that were changed. In `published_policy_evaluation/` the embedded copy of `rule_selectors/`
-(`frozen_selectors/`), the reference table, the weight file and the training and environment code of
-the earlier study are left out as well. The earlier packages keep their Korean run notes
-(`README_KO.md`, and `VALIDATION.md` in `strict_beta_sensitivity_40m/`) and their file lists
+(`frozen_selectors/`), the reference table, the checkpoint used in the earlier study and the training
+and environment code of that study are left out as well. The earlier packages keep their Korean run
+notes (`README_KO.md`, and `VALIDATION.md` in `strict_beta_sensitivity_40m/`) and their file lists
 (`PACKAGE_SHA256.json` or `PACKAGE_CONTENTS.json`); an English translation is given beside each
 note (`README.md`, `VALIDATION_EN.md`). The notes were written when the packages were prepared for
 execution on the original server, and the table numbers in them and in the identifiers of these
@@ -220,10 +220,13 @@ This is a materials archive, not a turnkey pipeline. Please note:
   results.
 - For the published policy of the authors' earlier study (reference [13] of the article), the
   archive includes the evaluation code (`src/published_policy_evaluation/`) and the stored per-map
-  results and routes (`results/published_policy/`). The weight file and the training and environment
-  code of the earlier study are not included, so the routes of that policy cannot be regenerated from
-  this archive alone; the weight file is available from the corresponding author on reasonable
-  request. `scripts/published_policy.py` recomputes the reported values from the stored results.
+  results and routes (`results/published_policy/`). `scripts/published_policy.py` recomputes the
+  reported values from the stored results. The routes of that policy cannot be regenerated from this
+  archive alone. Regenerating them requires the checkpoint used in the earlier study and run-time
+  files of the evaluation package that are not included (for example its package inventory, its
+  protocol records, its reference table and `frozen_selectors/`, its copy of `rule_selectors/`). The
+  training and environment code of the earlier study is not included either. The checkpoint is
+  available from the corresponding author on reasonable request.
 - Also not included: training logs and intermediate checkpoints, the run notes and protocol records
   of the packages from `zigzag_local_search/` onward, the routes of the sensitivity evaluation
   (Tables S27–S29 are recomputed from its per-route results), and the raw logs of the preliminary

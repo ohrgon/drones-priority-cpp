@@ -1,5 +1,18 @@
 # Changes
 
+## 1.2.1 (2026-12-15)
+
+Wording only. No data, result, model or code file is changed.
+
+Changed
+
+- `README.md`, `results/published_policy/README.md` and `provenance/RENAME_MAP.md` call the file that
+  holds the policy of the earlier study "the checkpoint used in the earlier study", as the article
+  does. Version 1.2.0 called it the "weight file" and its contents the "published weights". The item
+  on this policy under "Scope and limitations" in `README.md` states what regenerating its routes
+  requires: this checkpoint and run-time files of the evaluation package that are not included.
+- `results/TABLE_SOURCE_MAP.json`: the caption of Figure 1 follows the article.
+
 ## 1.2.0 (2026-12-14)
 
 Title and table numbers follow the article "Planner Selection for Single-UAV Coverage with

@@ -82,8 +82,8 @@ rules were applied to them as above.
   `src/published_policy_evaluation/` contains the eleven source files written for the evaluation of
   the published policy; the package's copy of `rule_selectors/` (`frozen_selectors/`; its sources
   are byte-identical to that package on the server), its reference tables and protocol records, and
-  the weight file and the training and environment code of the earlier study are not included. The
-  hash checks in `common.py` refer to these server files.
+  the checkpoint used in the earlier study and the training and environment code of that study are
+  not included. The hash checks in `common.py` refer to these server files.
 - **Checkpoints.** In the nine checkpoints of `models/relaxed_b1/`, `models/relaxed_b2/` and
   `models/relaxed_b4/` the logging path stored in the `data` member of the archive was replaced in the
   same way; all other members are byte-identical (`provenance/CHECKPOINTS.json`).
